@@ -109,6 +109,7 @@ section h3 { font-size:0.98rem; color:var(--navy); margin:14px 0 4px; }
 </div></main>
 <script>
 (function(){
+  var seite = location.href;
   var ENDPOINT = "https://script.google.com/macros/s/AKfycbwE-XOLXHL0JzcD2p2CJV63wbU7HzBnxd_pSXTOCKFWSI1-MXvZn-VgfGM2GQKwhguZOw/exec";
   function $(id){ return document.getElementById(id); }
   function zeige(id){ $(id).hidden = false; }
@@ -134,10 +135,12 @@ section h3 { font-size:0.98rem; color:var(--navy); margin:14px 0 4px; }
     })
     .catch(function(){
       hinweis("Gerade nicht erreichbar", "Die Auswertung ist im Moment nicht erreichbar. Bitte laden Sie die Seite in ein paar Minuten neu. Ihre Angaben bleiben sieben Tage gespeichert.");
-      $("hinweis-link").textContent = "Seite neu laden"; $("hinweis-link").href = location.href;
+      $("hinweis-link").textContent = "Seite neu laden"; $("hinweis-link").href = seite;
     });
 })();
 </script>
 <footer><div class="wrap">Corsica Security GmbH, Pflügerstraße 18, 12047 Berlin &middot; <a href="/blog/">Blog</a> &middot; <a href="/impressum.html">Impressum</a> &middot; <a href="/datenschutz.html">Datenschutz</a></div></footer>
+<script>if(location.search&&history.replaceState)history.replaceState(null,'',location.pathname);window.goatcounter={path:location.pathname};</script>
+<script data-goatcounter="https://corsica-security.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
