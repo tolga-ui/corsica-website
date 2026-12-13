@@ -418,7 +418,7 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
     <div class="direct">Tolga Ermis<br><a href="tel:+491621898219">+49 162 189 8219</a><br><a href="mailto:tolga.ermis@corsica-security.de">tolga.ermis@corsica-security.de</a></div>
     <p class="small">Corsica Security GmbH · Pflügerstraße 18 · 12047 Berlin<br>Antwort in der Regel innerhalb von 48 Stunden. <br>Für Inhaber: <a href="checkliste/">Nachfolge-Checkliste</a><br>Für Berater und Vermittler: <a href="ankaufsprofil/">Ankaufsprofil</a> (<a href="assets/Corsica_Ankaufsprofil.pdf">PDF</a>)</p>
   </div>
-  <form name="kontakt" method="POST" action="kontakt.php" accept-charset="UTF-8">
+  <form name="kontakt" id="kontakt-form" method="POST" action="https://script.google.com/macros/s/AKfycbx6OJyQoIkyRkkXhUSpeG2N06ZJGuvzs43OahybDnIaN0RdRcoX4GzTT3s05czsTNFz6g/exec" accept-charset="UTF-8">
     <p id="formhint" hidden style="color:#f3d38a; font-size:0.9rem; margin-bottom:12px;"></p>
     <p style="display:none;"><label>Website<input name="website"></label></p>
     <label for="f1">Firma</label><input id="f1" name="firma" type="text">
@@ -436,6 +436,18 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
 </div></footer>
 <script>
 (function(){var q=new URLSearchParams(location.search).get("fehler");if(!q)return;var h=document.getElementById("formhint");if(!h)return;h.hidden=false;h.textContent=q==="1"?"Bitte Name, eine Kontaktmöglichkeit und das Häkchen zum Datenschutz ausfüllen.":"Das Formular konnte gerade nicht gesendet werden. Rufen Sie an oder schreiben Sie an tolga.ermis@corsica-security.de.";})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('kontakt-form'); if(!f){return;}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var b=f.querySelector('button,[type=submit]'); if(b){b.disabled=true;}
+    fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))})
+      .then(function(){window.location.href='danke.html';})
+      .catch(function(){window.location.href='index.html?fehler=2#kontakt';});
+  });
+})();
 </script>
 </body>
 </html>
