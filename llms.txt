@@ -14,3 +14,6 @@
 - [Nachfolge-Leitfaden](https://corsica-security.de/leitfaden/): kostenloser Leitfaden für Inhaber, 15 Seiten als PDF: Zeitplan, Wege, was Käufer prüfen, Leitstelle, Mitarbeiter, Unterlagen
 - [Für Berater und Vermittler](https://corsica-security.de/fuer-vermittler/)
 - [Presse und Vorträge](https://corsica-security.de/presse/)
+
+## Blog
+- [Blog: alle Beiträge](https://corsica-security.de/blog/)
