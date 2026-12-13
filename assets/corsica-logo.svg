@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360">
+  <rect width="1400" height="360" fill="#FFFFFF"/>
+  <polygon points="140,70 210,95 210,180 175,235 140,265 105,235 70,180 70,95" fill="#0B2A3D"/>
+  <line x1="140" y1="90" x2="140" y2="242" stroke="#FFFFFF" stroke-width="6"/>
+  <path d="M188,133 L162,133 M188,200 L162,200 M162,153 L198,153 M162,180 L198,180 M162,153 L162,180" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="square"/>
+  <path d="M169,117 C107,117 107,216 169,216" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="square"/>
+  <line x1="300" y1="78" x2="300" y2="270" stroke="#A8B2BA" stroke-width="3"/>
+  <text x="340" y="165" font-family="DejaVu Sans, Arial, sans-serif" font-size="92" font-weight="700" fill="#0B2A3D">Corsica-Security</text>
+  <text x="344" y="245" font-family="DejaVu Sans, Arial, sans-serif" font-size="42" fill="#1F5B7A">Nachfolge im Sicherheitsmarkt</text>
+</svg>

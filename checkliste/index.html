@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="description" content="Nachfolge-Checkliste für Inhaber von Errichter- und Leitstellenbetrieben: zehn Punkte mit Selbstcheck, Unterlagen für das erste Gespräch und PDF.">
+<title>Nachfolge selbst gestalten | Corsica Security</title>
+<link rel="icon" type="image/png" href="/assets/favicon-96.png">
+<style>
+:root { --ink:#141b20; --ink-soft:#3b464d; --muted:#6a747b; --line:#dfe3e6; --bg:#fff; --bg-alt:#f3f5f6; --navy:#0f2733; --navy-2:#153646; --accent:#c6a15b; --accent-deep:#a8843f; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased; }
+a { color:inherit; }
+.wrap { max-width:780px; margin:0 auto; padding:0 24px; }
+header { background:var(--navy); }
+header .wrap { display:flex; align-items:center; justify-content:space-between; height:72px; max-width:1120px; }
+header img { height:30px; width:auto; display:block; }
+header .tel { color:#fff; font-weight:600; text-decoration:none; font-size:0.95rem; }
+.hero { background:var(--navy); color:#fff; padding:56px 0 64px; border-top:1px solid rgba(255,255,255,0.08); }
+.label { font-size:0.78rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:14px; }
+h1 { font-size:clamp(1.9rem,4.4vw,2.7rem); line-height:1.15; letter-spacing:-0.01em; }
+.hero p { color:rgba(255,255,255,0.85); font-size:1.12rem; margin-top:20px; max-width:56ch; }
+.hero .cta { margin-top:30px; display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+.btn { display:inline-block; background:var(--accent); color:var(--navy); padding:12px 22px; border-radius:5px; font-weight:700; font-size:0.98rem; text-decoration:none; border:0; cursor:pointer; font-family:inherit; }
+.btn:hover { background:#d8b771; }
+.hero .meta { color:rgba(255,255,255,0.65); font-size:0.92rem; }
+section { padding:56px 0; }
+section.alt { background:var(--bg-alt); }
+h2 { font-size:clamp(1.45rem,3vw,1.9rem); color:var(--navy); line-height:1.2; margin-bottom:14px; }
+.intro p { color:var(--ink-soft); margin-top:12px; }
+ol.points { list-style:none; counter-reset:p; margin-top:28px; }
+ol.points li { counter-increment:p; position:relative; padding:26px 0 26px 64px; border-top:1px solid var(--line); }
+ol.points li:last-child { border-bottom:1px solid var(--line); }
+ol.points li::before { content:counter(p, decimal-leading-zero); position:absolute; left:0; top:24px; font-size:1.5rem; font-weight:700; color:var(--accent-deep); }
+ol.points h3 { font-size:1.12rem; color:var(--navy); }
+ol.points p { color:var(--ink-soft); margin-top:6px; }
+.q { margin-top:12px; padding:12px 16px; background:var(--bg-alt); border-left:3px solid var(--accent); color:var(--ink); font-weight:600; }
+.check { margin-top:12px; display:flex; gap:10px; }
+.check button { font:inherit; font-size:0.88rem; padding:6px 14px; border-radius:20px; border:1px solid var(--line); background:#fff; color:var(--ink-soft); cursor:pointer; }
+.check button[aria-pressed="true"].ok { background:var(--navy); border-color:var(--navy); color:#fff; }
+.check button[aria-pressed="true"].open { background:var(--accent); border-color:var(--accent); color:var(--navy); }
+.score { margin-top:26px; padding:18px 20px; background:var(--navy); color:#fff; border-radius:6px; }
+.score b { color:var(--accent); }
+.score p { color:rgba(255,255,255,0.85); margin-top:4px; font-size:0.95rem; }
+.score .stage { color:#fff; font-weight:700; font-size:1.05rem; margin-top:12px; }
+.score .cta { margin-top:16px; }
+ul.docs { list-style:none; margin-top:22px; }
+ul.docs li { display:flex; justify-content:space-between; align-items:center; gap:10px 18px; flex-wrap:wrap; padding:14px 0; border-top:1px solid var(--line); }
+ul.docs li:last-child { border-bottom:1px solid var(--line); }
+ul.docs li span { flex:1 1 320px; }
+ul.docs .check { margin-top:0; }
+.ways { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:24px; }
+.way { background:#fff; border:1px solid var(--line); border-radius:6px; padding:18px 20px; }
+.way h3 { font-size:1rem; color:var(--navy); margin-bottom:8px; }
+.way p { font-size:0.95rem; color:var(--ink-soft); }
+.way .plus, .way .minus { display:block; padding-left:18px; position:relative; margin-top:4px; }
+.way .plus::before { content:"+"; position:absolute; left:0; color:var(--accent-deep); font-weight:700; }
+.way .minus::before { content:"\2013"; position:absolute; left:0; color:var(--muted); font-weight:700; }
+.contact { display:grid; grid-template-columns:120px 1fr; gap:24px; align-items:start; }
+.contact img { width:120px; height:120px; border-radius:50%; object-fit:cover; display:block; }
+.contact p { color:var(--ink-soft); margin-top:10px; }
+.contact .cta { margin-top:20px; display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+.contact .cta a.tel { font-weight:600; color:var(--navy); text-decoration:none; }
+.webinar { margin-top:28px; padding:16px 20px; border:1px solid var(--accent); border-radius:6px; color:var(--ink-soft); }
+.webinar b { color:var(--navy); }
+footer { background:var(--navy); color:rgba(255,255,255,0.7); font-size:0.88rem; padding:28px 0; }
+footer a { color:rgba(255,255,255,0.85); }
+footer p + p { margin-top:6px; }
+@media (max-width:640px) {
+  .ways, .contact { grid-template-columns:1fr; }
+  ol.points li { padding-left:0; padding-top:56px; }
+  ol.points li::before { top:22px; }
+  header .tel { display:none; }
+}
+@media print {
+  @page { size:A4; margin:16mm 16mm 18mm; }
+  body { font-size:11pt; line-height:1.5; }
+  header, .hero, footer { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .hero { padding:28px 0 32px; }
+  .hero .cta, .score, .noprint { display:none !important; }
+  section { padding:24px 0; }
+  ol.points li { break-inside:avoid; padding-top:16px; padding-bottom:16px; }
+  .check button { border-color:#999; background:#fff !important; color:var(--ink) !important; }
+  .check button::before { content:"\2610  "; }
+  .ways { break-inside:avoid; }
+  ul.docs li { break-inside:avoid; padding:8px 0; }
+  .ways-sec { break-inside:avoid; }
+  .way, .contact, .webinar { break-inside:avoid; }
+  .wrap { max-width:none; padding:0; }
+  header .wrap, .hero .wrap, footer .wrap { padding:0 4mm; }
+}
+</style>
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Corsica Security">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://corsica-security.de/checkliste/">
+<meta property="og:title" content="Nachfolge-Checkliste für Errichter und Leitstellen">
+<meta property="og:description" content="Nachfolge-Checkliste für Inhaber von Errichter- und Leitstellenbetrieben: zehn Punkte mit Selbstcheck, Unterlagen für das erste Gespräch und PDF.">
+<meta property="og:image" content="https://corsica-security.de/assets/og-image.jpg">
+<meta property="og:image:secure_url" content="https://corsica-security.de/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Corsica Security: Wir übernehmen Errichter und Leitstellen und führen Ihr Lebenswerk fort.">
+</head>
+<body>
+<header><div class="wrap">
+  <a href="/" aria-label="Corsica Security"><img src="/assets/corsica-wordmark.png" alt="Corsica Security" width="857" height="208"></a>
+  <a class="tel" href="tel:+491621898219">+49 162 189 8219</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="label">Für Inhaber von Errichter- und NSL-Betrieben</div>
+  <h1>Nachfolge selbst gestalten</h1>
+  <p>Zehn Punkte, die in unserer Branche am meisten Vorlauf brauchen. Zu jedem eine Frage an sich selbst. Wer sie früh klärt, entscheidet selbst: wie, wann und mit wem.</p>
+  <div class="cta">
+    <a class="btn" id="pdf" href="/assets/Corsica_Nachfolge-Checkliste.pdf" download>Als PDF speichern</a>
+  <p class="fwd-line"><a id="fwd" href="#">An eine Kollegin oder einen Kollegen weiterleiten</a></p>
+    <span class="meta">Lesezeit etwa 8 Minuten</span>
+  </div>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <h2>Was Ihnen frühe Klarheit bringt</h2>
+  <p>Ihr Betrieb ist Ihr Lebenswerk. Wer die Nachfolge in Ruhe vorbereitet, hat beim Übergang die Wahl: zwischen mehreren Wegen, beim Zeitpunkt und bei den Menschen, denen er Mitarbeiter und Kunden anvertraut. Wer erst unter Druck anfängt, hat diese Wahl oft nicht mehr.</p>
+  <p>Markieren Sie bei jedem Punkt, ob er für Sie geklärt oder offen ist. Am Ende sehen Sie, wo Sie stehen.</p>
+
+  <ol class="points">
+    <li data-k="1">
+      <h3>Ihr Ziel</h3>
+      <p>Bevor es um Käufer und Zahlen geht: Was soll aus Ihrem Betrieb, Ihren Mitarbeitern und Ihrem Namen werden? Und was wollen Sie selbst danach tun?</p>
+      <div class="q">Was wäre für mich ein guter Ausgang, und was auf keinen Fall?</div>
+    </li>
+    <li data-k="2">
+      <h3>Ihr Zeitplan</h3>
+      <p>Wer den Zeitpunkt selbst wählt, spricht aus Ruhe und nicht aus Not. Viele Inhaber begleiten den Übergang noch einige Jahre, nur mit weniger Alltag. Das gibt Kunden und Mitarbeitern Sicherheit.</p>
+      <div class="q">Bis wann möchte ich das Tagesgeschäft abgeben, und wie lange will ich danach noch dabei sein?</div>
+    </li>
+    <li data-k="3">
+      <h3>Die zweite Ebene</h3>
+      <p>Je mehr ohne Sie läuft, desto freier sind Sie: heute im Urlaub und morgen beim Übergang. Das gilt auch für Ihre Kunden. Wenn die wichtigsten einen zweiten festen Ansprechpartner kennen, bleiben sie dem Betrieb treu.</p>
+      <div class="q">Läuft der Betrieb drei Monate ohne mich, auch bei den Kunden?</div>
+    </li>
+    <li data-k="4">
+      <h3>Anerkennungen und Erlaubnisse</h3>
+      <p>VdS-Anerkennung, DIN 14675, NSL-Zertifizierung oder die Erlaubnis nach § 34a GewO hängen an benannten Personen. Wer sie rechtzeitig breiter aufstellt, schützt, was Sie über Jahre aufgebaut haben.</p>
+      <div class="q">An wen sind unsere Anerkennungen gebunden, und wer könnte diese Rolle übernehmen?</div>
+    </li>
+    <li data-k="5">
+      <h3>Ihre Schlüsselleute</h3>
+      <p>Gute Techniker und Disponenten sind schwer zu finden. Wer früh mit ihnen spricht, gibt ihnen Sicherheit und hält sie über den Wechsel hinaus.</p>
+      <div class="q">Welche drei Mitarbeiter tragen den Betrieb, und wissen sie, dass ich mit ihnen plane?</div>
+    </li>
+    <li data-k="6">
+      <h3>Verträge auf die Firma</h3>
+      <p>Wartungs- und Aufschaltverträge sind Ihr wiederkehrender Umsatz. Schriftlich, aktuell und auf die Firma ausgestellt bleiben sie dem Betrieb erhalten, auch wenn Sie nicht mehr jeden Kunden selbst betreuen. Schauen Sie dabei auch in Miet-, Leasing- und Rahmenverträge: Was gilt dort bei einem Inhaberwechsel?</p>
+      <div class="q">Sind unsere Verträge schriftlich, aktuell und auf die Firma ausgestellt, und laufen sie bei einem Inhaberwechsel weiter?</div>
+    </li>
+    <li data-k="7">
+      <h3>Klare Zahlen</h3>
+      <p>Saubere Zahlen machen den Wert Ihrer Arbeit sichtbar. Dazu gehören die Jahresabschlüsse der letzten drei Jahre, eine aktuelle BWA und der Umsatz getrennt nach Wartung, Aufschaltung und Projekten. Private und einmalige Kosten sind belegt, anstehende Investitionen wie Fahrzeuge oder Leitstellentechnik offen benannt.</p>
+      <div class="q">Kann ich die Zahlen der letzten drei Jahre erklären, mit privaten Kosten und anstehenden Investitionen?</div>
+    </li>
+    <li data-k="8">
+      <h3>Ihr Wert</h3>
+      <p>Der Wert eines Betriebs ergibt sich aus dem Gewinn, den er auch ohne Sie verlässlich erwirtschaftet. Dafür rechnet man ein marktübliches Gehalt für die Geschäftsführung heraus, denn ein Käufer bezahlt den Kaufpreis aus den Gewinnen der kommenden Jahre. Eine neutrale erste Einschätzung bekommen Sie bei Ihrem Steuerberater, der IHK oder der Handwerkskammer.</p>
+      <div class="q">Weiß ich, welchen Gewinn mein Betrieb nach einem marktüblichen Geschäftsführergehalt erzielt?</div>
+    </li>
+    <li data-k="9">
+      <h3>Steuer, Familie und Immobilie</h3>
+      <p>Form und Zeitpunkt des Übergangs haben große steuerliche Folgen. Gehört das Betriebsgebäude Ihnen privat, ist es mit einem klaren Mietvertrag oft eine gute laufende Einnahme. Wer Steuerberater und Familie früh einbindet, vermeidet Überraschungen und behält die Wahl.</p>
+      <div class="q">Habe ich mit Steuerberater und Familie über Zeitpunkt, Form und das Gebäude gesprochen?</div>
+    </li>
+    <li data-k="10">
+      <h3>Notfallplan</h3>
+      <p>Vollmachten und eine Vertretungsregel schützen Ihre Familie, Ihre Mitarbeiter und Ihre Kunden, falls Sie einmal plötzlich ausfallen.</p>
+      <div class="q">Wer kann morgen Rechnungen, Lohn und Verträge unterschreiben, wenn ich ausfalle?</div>
+    </li>
+  </ol>
+
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>Ihre Unterlagen für das erste Gespräch</h2>
+  <p style="color:var(--ink-soft)">Diese Unterlagen braucht jeder ernsthafte Nachfolger, ob aus der Familie, aus dem Team oder von außen. Wer sie bereit hat, bekommt schneller ein belastbares Angebot. Ausgetauscht werden sie erst unter einer Vertraulichkeitsvereinbarung.</p>
+  <ul class="docs">
+    <li data-d="1"><span>Jahresabschlüsse der letzten drei Jahre</span></li>
+    <li data-d="2"><span>Aktuelle BWA</span></li>
+    <li data-d="3"><span>Umsatz getrennt nach Wartung, Aufschaltung und Projekten</span></li>
+    <li data-d="4"><span>Übersicht der Wartungs- und Aufschaltverträge mit Anzahl, Volumen und Laufzeit</span></li>
+    <li data-d="5"><span>Mitarbeiterübersicht mit Funktion und Qualifikation, ohne Namen</span></li>
+    <li data-d="6"><span>Anerkennungen und Zertifikate, etwa VdS, DIN 14675, DIN EN 50518</span></li>
+    <li data-d="7"><span>Kurzprofil auf einer halben Seite: was Sie machen, für wen und womit Sie Geld verdienen</span></li>
+    <li data-d="8"><span>Ihre Preisvorstellung als Spanne</span></li>
+  </ul>
+
+  <div class="score" id="score" hidden>
+    <div><b id="n-ok">0</b> von 10 Punkten geklärt, <b id="n-docs">0</b> von 8 Unterlagen bereit.</div>
+    <p class="stage" id="score-head"></p>
+    <p id="score-text"></p>
+    <div class="cta"><a class="btn" id="mail-open" href="mailto:tolga.ermis@corsica-security.de">Offene Punkte an Tolga schicken</a></div>
+  </div>
+</div></section>
+
+<section class="ways-sec"><div class="wrap">
+  <h2>Vier Wege der Nachfolge</h2>
+  <p style="color:var(--ink-soft)">Jeder Weg hat Stärken und einen Preis. Der richtige hängt von Ihren Antworten oben ab.</p>
+  <div class="ways">
+    <div class="way"><h3>In der Familie</h3><p><span class="plus">Name und Kultur bleiben in Ihrer Hand.</span><span class="minus">Braucht einen Nachfolger, der will und kann, und meist Jahre Vorlauf.</span></p></div>
+    <div class="way"><h3>An Mitarbeiter</h3><p><span class="plus">Kontinuität für Team und Kunden.</span><span class="minus">Die Finanzierung ist oft die Hürde, häufig mit Verkäuferdarlehen.</span></p></div>
+    <div class="way"><h3>An einen Wettbewerber</h3><p><span class="plus">Oft schnell und klar geregelt.</span><span class="minus">Name und Eigenständigkeit gehen häufig verloren.</span></p></div>
+    <div class="way"><h3>In eine Unternehmergruppe</h3><p><span class="plus">Name und Team bleiben, Sie können beteiligt bleiben.</span><span class="minus">Sie geben Kontrolle ab und berichten an eine Gruppe.</span></p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="contact">
+    <img src="/assets/portrait.jpg" alt="Tolga Ermis">
+    <div>
+      <h2>Ein Punkt offen, den Sie besprechen möchten?</h2>
+      <p>Ich bin Tolga Ermis und arbeite seit 2019 in dieser Branche, zuerst als Gründer von promiseQ, einer KI-Alarmbearbeitung für Leitstellen, danach in der Europa-Leitung eines US-Technologieanbieters. Mit Corsica Security übernehmen wir Errichter und Leitstellen und führen sie unter ihrem Namen weiter.</p>
+      <p>Ein Gespräch von 30 Minuten ist unverbindlich und vertraulich. Buchen Sie direkt einen Termin, oder schreiben Sie mir einen kurzen Satz.</p>
+      <div class="cta">
+        <a class="btn" href="https://calendar.app.google/epyazHtkKnNoMVPr8" target="_blank" rel="noopener">30 Minuten buchen</a>
+        <a class="tel" href="mailto:tolga.ermis@corsica-security.de?subject=Nachfolge-Checkliste">Mail an Tolga</a>
+        <a class="tel" href="tel:+491621898219">+49 162 189 8219</a>
+      </div>
+    </div>
+  </div>
+  <div class="webinar"><b>VdS-Webinar am 16.02.2027:</b> Ich spreche dort über die Nachfolge im Errichter- und NSL-Betrieb.</div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Corsica Security GmbH, Berlin &middot; <a href="/impressum.html">Impressum</a> &middot; <a href="/datenschutz.html">Datenschutz</a></p>
+  <p class="noprint">Diese Seite zählt Aufrufe und Lesedauer, ohne Cookies. Ihre Markierungen im Selbstcheck bleiben in Ihrem Browser, außer Sie schicken sie selbst per Mail.</p>
+</div></footer>
+
+<script>
+(function () {
+  var EP = 'https://script.google.com/macros/s/AKfycbwXXANkAmzwQIwVW2JclOS5JV_SHAn95s19PTXrdn5-H_F8Hr10JcRETNgzGjyIg2HE/exec';
+  var STUFEN = [15, 30, 60, 120, 300];
+  var T = (new URLSearchParams(location.search).get('t') || '').replace(/[^a-f0-9]/gi, '').slice(0, 16);
+  var ORIG = T; if (!T) T = 'a0a0a0a0a0';
+  if (T && history.replaceState) history.replaceState(null, '', location.pathname);
+  function send(ev, s) {
+    if (!T) return;
+    var u = EP + '?t=' + T + '&ev=' + ev + (s ? '&s=' + s : '') + '&ua=' + encodeURIComponent(navigator.userAgent.slice(0, 120));
+    try { fetch(u, { mode: 'no-cors', keepalive: true }); } catch (e) { new Image().src = u; }
+  }
+  send('open');
+  var sek = 0, i = 0;
+  setInterval(function () {
+    if (document.visibilityState !== 'visible' || i >= STUFEN.length) return;
+    sek += 1;
+    if (sek >= STUFEN[i]) { send('read', STUFEN[i]); i++; }
+  }, 1000);
+  document.getElementById('pdf').addEventListener('click', function () { send('pdf'); });
+  var fwd = document.getElementById('fwd');
+  if (fwd) {
+    var ft = (ORIG.length === 16 ? ORIG : (ORIG || 'a0a0a0a0a0').slice(0, 10) + 'f0f0f0');
+    var url = location.origin + location.pathname + '?t=' + ft;
+    fwd.href = 'mailto:?subject=' + encodeURIComponent('Checkliste Nachfolge im Errichter- und NSL-Betrieb') +
+      '&body=' + encodeURIComponent('Hallo,\n\nich habe diese Checkliste gelesen und glaube, sie ist auch für Sie nützlich: zehn Punkte zur Nachfolge, die in unserer Branche Zeit kosten.\n\n' + url + '\n\nViele Grüße');
+    fwd.addEventListener('click', function () { send('pdf'); });
+  }
+
+  // self-check: stays in this browser unless the visitor sends it by mail
+  var KEY = 'corsica-check-v2', state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+  var points = document.querySelectorAll('ol.points li'), docs = document.querySelectorAll('ul.docs li');
+  function addButtons(el, key, labels) {
+    var box = document.createElement('div');
+    box.className = 'check';
+    labels.forEach(function (o) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = o[0]; b.textContent = o[1]; b.setAttribute('data-key', key);
+      b.addEventListener('click', function () {
+        state[key] = state[key] === o[0] ? '' : o[0];
+        try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+        render();
+      });
+      box.appendChild(b);
+    });
+    el.appendChild(box);
+  }
+  points.forEach(function (li) { addButtons(li, 'p' + li.getAttribute('data-k'), [['ok', 'Geklärt'], ['open', 'Offen']]); });
+  docs.forEach(function (li) { addButtons(li, 'd' + li.getAttribute('data-d'), [['ok', 'Liegt vor'], ['open', 'Fehlt noch']]); });
+  function openList(list, attr, prefix, sel) {
+    var out = [];
+    list.forEach(function (li) { if (state[prefix + li.getAttribute(attr)] !== 'ok') out.push('- ' + li.querySelector(sel).textContent); });
+    return out;
+  }
+  function render() {
+    var okP = 0, okD = 0, any = false;
+    document.querySelectorAll('.check button').forEach(function (b) {
+      b.setAttribute('aria-pressed', state[b.getAttribute('data-key')] === b.className ? 'true' : 'false');
+    });
+    Object.keys(state).forEach(function (k) {
+      if (state[k]) any = true;
+      if (state[k] === 'ok' && k.charAt(0) === 'p') okP++;
+      if (state[k] === 'ok' && k.charAt(0) === 'd') okD++;
+    });
+    document.getElementById('n-ok').textContent = okP;
+    document.getElementById('n-docs').textContent = okD;
+    document.getElementById('score').hidden = !any;
+    var head, text;
+    if (okP >= 8 && okD >= 6) { head = 'Gut vorbereitet'; text = 'Sie können Gespräche führen, mit wem und wann Sie möchten.'; }
+    else if (okP >= 4) { head = 'Eine gute Grundlage'; text = 'Ihre offenen Punkte sind eine klare Liste für die nächsten Monate und für das Gespräch mit Ihrem Steuerberater.'; }
+    else { head = 'Ein guter Zeitpunkt anzufangen'; text = 'Die meisten Punkte brauchen vor allem Vorlauf. Wer heute beginnt, hat beim Übergang die Wahl.'; }
+    document.getElementById('score-head').textContent = head;
+    document.getElementById('score-text').textContent = text;
+  }
+  document.getElementById('mail-open').addEventListener('click', function (e) {
+    var p = openList(points, 'data-k', 'p', 'h3'), d = openList(docs, 'data-d', 'd', 'span');
+    var body = 'Hallo Herr Ermis,\n\nich bin Ihre Nachfolge-Checkliste durchgegangen.\n';
+    if (p.length) body += '\nNoch offen sind bei mir:\n' + p.join('\n') + '\n';
+    if (d.length) body += '\nDiese Unterlagen fehlen noch:\n' + d.join('\n') + '\n';
+    body += '\nViele Grüße\n';
+    this.href = 'mailto:tolga.ermis@corsica-security.de?subject=' + encodeURIComponent('Nachfolge-Checkliste: meine offenen Punkte') + '&body=' + encodeURIComponent(body);
+    send('mail');
+  });
+  render();
+})();
+</script>
+</body>
+</html>

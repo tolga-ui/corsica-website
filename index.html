@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corsica Security | Nachfolge für Errichter und Leitstellen</title>
+<meta name="description" content="Corsica Security übernimmt inhabergeführte Errichter und Notruf- und Serviceleitstellen in Deutschland und führt sie unter ihrem Namen weiter.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/favicon-96.png">
+<style>
+:root { --ink:#141b20; --ink-soft:#3b464d; --muted:#6a747b; --line:#dfe3e6; --bg:#fff; --bg-alt:#f3f5f6; --navy:#0f2733; --navy-2:#153646; --accent:#c6a15b; --accent-deep:#a8843f; --max:1120px; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { font-family:"Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; font-size:17px; -webkit-font-smoothing:antialiased; }
+h1,h2,h3 { line-height:1.15; letter-spacing:-0.01em; font-weight:700; }
+h1 { font-size:clamp(1.9rem,3.8vw,2.9rem); }
+h2 { font-size:clamp(1.6rem,3vw,2.3rem); color:var(--navy); }
+h3 { font-size:1.15rem; }
+p { color:var(--ink-soft); }
+a { color:inherit; text-decoration:none; }
+.wrap { max-width:var(--max); margin:0 auto; padding:0 24px; }
+.label { font-size:0.8rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-deep); margin-bottom:12px; }
+header { position:sticky; top:0; z-index:50; background:var(--navy); border-bottom:1px solid rgba(255,255,255,0.08); }
+.nav { display:flex; align-items:center; justify-content:space-between; gap:16px; height:70px; max-width:var(--max); margin:0 auto; padding:0 24px; color:#fff; }
+.brand { display:flex; align-items:center; gap:11px; font-weight:700; font-size:1.05rem; }
+.brand img { display:block; height:38px; width:auto; }
+@media (max-width:520px){ .brand img { height:30px; } }
+.nav-right { display:flex; align-items:center; gap:22px; font-size:0.95rem; }
+.nav-right .tel { color:#fff; font-weight:600; }
+.nav-right .mail { color:rgba(255,255,255,0.8); }
+.btn { display:inline-block; background:var(--accent); color:var(--navy); padding:12px 22px; border-radius:5px; font-weight:700; font-size:0.98rem; }
+.btn:hover { background:#d8b771; }
+@media (max-width:760px){ .nav-right .mail, .nav-right .btn{ display:none; } }
+.hero { background:var(--navy); color:#fff; position:relative; overflow:hidden; }
+.hero-grid { display:grid; grid-template-columns:1.1fr 0.9fr; min-height:620px; align-items:stretch; }
+.hero-text { padding:88px 24px 80px; max-width:600px; margin-left:auto; }
+.hero-text h1 { color:#fff; }
+.hero-text p.lede { color:rgba(255,255,255,0.85); font-size:1.12rem; margin-top:24px; max-width:52ch; }
+.hero-text .cta { margin-top:34px; display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
+.hero-text .cta .tel { color:#fff; font-weight:600; font-size:1.02rem; padding:12px 6px; }
+.hero-img { position:relative; min-height:420px; }
+.hero-img img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 18%; }
+.hero-img::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg, var(--navy) 0%, rgba(15,39,51,0.5) 10%, rgba(15,39,51,0) 28%); }
+.hero-img figcaption { position:absolute; right:22px; bottom:18px; font-size:0.82rem; color:rgba(255,255,255,0.75); background:rgba(15,39,51,0.55); padding:6px 10px; border-radius:4px; }
+@media (max-width:860px){ .hero-grid{ grid-template-columns:1fr; } .hero-text{ padding:56px 24px 40px; max-width:none; } .hero-img{ min-height:380px; } .hero-img::after{ background:linear-gradient(180deg, var(--navy) 0%, rgba(15,39,51,0) 12%); } .hero-img img{ object-position:center 10%; } }
+.facts { background:var(--navy-2); color:#fff; border-top:1px solid rgba(255,255,255,0.1); }
+.facts .wrap { display:grid; grid-template-columns:repeat(3,1fr); gap:0; }
+.facts div { padding:20px 24px 20px 20px; font-size:0.95rem; border-left:1px solid rgba(255,255,255,0.12); }
+.facts b { display:block; color:var(--accent); font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:3px; }
+.facts span { color:rgba(255,255,255,0.88); }
+@media (max-width:860px){ .facts .wrap{ grid-template-columns:1fr 1fr; } }
+@media (max-width:520px){ .facts .wrap{ grid-template-columns:1fr; } }
+section { padding:80px 0; }
+section.alt { background:var(--bg-alt); }
+.head { max-width:64ch; margin-bottom:36px; }
+.head p { font-size:1.1rem; margin-top:14px; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:36px; }
+@media (max-width:760px){ .two{ grid-template-columns:1fr; } }
+.box { background:#fff; border:1px solid var(--line); border-radius:8px; padding:28px 30px; }
+.box.dark { background:var(--navy); border-color:var(--navy); }
+.box.dark h3, .box.dark li { color:#fff; }
+.box h3 { margin-bottom:14px; }
+.box ul { list-style:none; }
+.box li { padding:10px 0 10px 24px; position:relative; border-top:1px solid var(--line); color:var(--ink-soft); font-size:1rem; }
+.box.dark li { border-top-color:rgba(255,255,255,0.12); color:rgba(255,255,255,0.92); }
+.box li:first-child { border-top:0; }
+.box li::before { content:""; position:absolute; left:2px; top:18px; width:7px; height:7px; border-radius:50%; background:var(--accent); }
+.box .note { margin-top:16px; font-size:0.92rem; color:var(--muted); }
+.box.dark .note { color:rgba(255,255,255,0.65); }
+.diff { display:grid; grid-template-columns:repeat(2,1fr); gap:28px; }
+@media (max-width:860px){ .diff{ grid-template-columns:1fr; } }
+.diff div { border-top:3px solid var(--accent); padding-top:18px; }
+.diff h3 { color:var(--navy); margin-bottom:10px; font-size:1.2rem; }
+.diff p { font-size:1rem; }
+.steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+@media (max-width:980px){ .steps{ grid-template-columns:repeat(2,1fr); } }
+@media (max-width:560px){ .steps{ grid-template-columns:1fr; } }
+.step { border-top:3px solid var(--accent); padding-top:16px; }
+.step b { display:block; font-size:1.02rem; color:var(--navy); margin-bottom:6px; }
+.step .t { font-size:0.82rem; color:var(--accent-deep); font-weight:700; letter-spacing:0.04em; margin-bottom:8px; }
+.step p { font-size:0.95rem; }
+.method { margin-top:40px; padding:26px 30px; background:#fff; border:1px solid var(--line); border-radius:8px; max-width:900px; }
+.method h3 { margin-bottom:8px; color:var(--navy); }
+.people { display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:24px; align-items:start; }
+.person { background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+.person img { width:100%; height:260px; object-fit:cover; object-position:center top; display:block; }
+.person .m { padding:18px 20px 22px; }
+.person .role { font-size:0.74rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-deep); margin-bottom:5px; display:block; }
+.person b { display:block; font-size:1.05rem; color:var(--navy); }
+.person p { font-size:0.93rem; margin-top:8px; }
+.person.lead { border-color:rgba(198,161,91,0.7); box-shadow:0 18px 44px rgba(15,39,51,0.12); }
+.person.lead img { height:400px; object-position:center 18%; }
+.person.lead .role { display:inline-block; background:var(--accent); color:var(--navy); padding:4px 10px; border-radius:4px; margin-bottom:10px; }
+.person.lead b { font-size:1.4rem; }
+.person.lead .m { padding:22px 26px 26px; }
+.person.lead p { font-size:1rem; }
+@media (max-width:980px){ .people{ grid-template-columns:1fr 1fr; } .person.lead{ grid-column:1 / -1; } .person.lead img{ height:440px; object-position:center 12%; } }
+@media (max-width:600px){ .people{ grid-template-columns:1fr; } }
+.company { margin-top:34px; max-width:900px; color:var(--ink-soft); }
+.company p + p { margin-top:8px; }
+.qa { display:grid; grid-template-columns:1fr 1fr; gap:22px 40px; }
+@media (max-width:760px){ .qa{ grid-template-columns:1fr; } }
+.qa div { border-top:1px solid var(--line); padding-top:16px; }
+.qa b { display:block; color:var(--navy); margin-bottom:6px; font-size:1.02rem; }
+.qa p { font-size:0.97rem; }
+.contact { background:var(--navy); color:#fff; }
+.contact h2, .contact h3 { color:#fff; }
+.contact p { color:rgba(255,255,255,0.82); }
+.contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
+@media (max-width:820px){ .contact-grid{ grid-template-columns:1fr; } }
+.direct { font-size:1.35rem; line-height:1.5; margin-top:18px; }
+.direct a { color:#fff; font-weight:700; }
+.contact .small { font-size:0.92rem; color:rgba(255,255,255,0.7); margin-top:18px; }
+.contact .small a { color:#fff; border-bottom:1px solid rgba(255,255,255,0.4); }
+form { background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.16); border-radius:8px; padding:26px; }
+form label { display:block; font-size:0.85rem; color:rgba(255,255,255,0.75); margin:12px 0 5px; }
+form label:first-child { margin-top:0; }
+form input, form textarea { width:100%; padding:11px 12px; border-radius:5px; border:1px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.95); font-family:inherit; font-size:0.98rem; color:var(--ink); }
+form textarea { min-height:110px; resize:vertical; }
+form .chk { display:flex; gap:10px; align-items:flex-start; font-size:0.86rem; color:rgba(255,255,255,0.75); margin-top:14px; }
+form .chk input { width:auto; margin-top:4px; }
+form .btn { margin-top:18px; width:100%; text-align:center; border:0; cursor:pointer; font-family:inherit; }
+footer { background:#0a1b24; color:rgba(255,255,255,0.6); padding:30px 0; font-size:0.88rem; }
+.foot { display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; }
+footer a { color:rgba(255,255,255,0.75); }
+
+/* Hinweisleiste VdS-Webinar (Entwurf 24.11.2026) */
+.hinweis { background:#c6a15b; color:#0f2733; font-size:0.92rem; line-height:1.4; }
+.hinweis .in { max-width:1100px; margin:0 auto; padding:9px 44px 9px 20px; position:relative; text-align:center; }
+.hinweis b { font-weight:700; }
+.hinweis a { color:#0f2733; font-weight:700; text-decoration:underline; white-space:nowrap; }
+.hinweis button { position:absolute; right:10px; top:50%; transform:translateY(-50%); background:none; border:0; color:#0f2733; font-size:1.2rem; line-height:1; cursor:pointer; padding:4px 8px; }
+@media print { .hinweis { display:none; } }
+
+/* Abschnitt Mehr zum Thema (24.11.2026) */
+.themen { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+.thema { display:block; background:var(--bg-alt); border-radius:8px; padding:22px 20px; text-decoration:none; color:inherit; border-top:3px solid var(--accent); }
+.thema b { display:block; color:var(--navy); font-size:1.05rem; line-height:1.3; margin-bottom:8px; }
+.thema span { display:block; color:var(--ink-soft); font-size:0.95rem; line-height:1.5; }
+.thema i { display:block; font-style:normal; font-weight:700; color:var(--accent-deep); margin-top:12px; font-size:0.92rem; }
+@media (max-width:980px){ .themen{ grid-template-columns:1fr 1fr; } }
+@media (max-width:560px){ .themen{ grid-template-columns:1fr; } }
+
+/* Abschnitt Warum Corsica (08.12.2026) */
+.name-grid { display:grid; grid-template-columns:1.2fr 1fr; gap:48px; align-items:center; }
+.name-grid p { color:var(--ink-soft); line-height:1.65; margin:0 0 16px; }
+.name-grid p b { color:var(--navy); }
+.name-grid img { width:100%; height:auto; border-radius:8px; display:block; }
+@media (max-width:860px){ .name-grid{ grid-template-columns:1fr; gap:28px; } }
+.tuerme { margin:0; }
+.tuerme svg { width:100%; height:auto; display:block; border-radius:8px; }
+.tuerme figcaption { color:var(--ink-soft); font-size:0.85rem; line-height:1.45; margin-top:10px; }
+.tw-fire { animation:tw-flacker 3.2s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+.tw-f2 { animation-delay:.6s; } .tw-f3 { animation-delay:1.2s; }
+@keyframes tw-flacker { 0%,100% { opacity:1; } 45% { opacity:.78; } 60% { opacity:.95; } }
+@media (prefers-reduced-motion: reduce) { .tw-fire { animation:none; } .tw-spark { display:none; } }
+</style>
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Corsica Security">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://corsica-security.de/">
+<meta property="og:title" content="Corsica Security: Nachfolge für Errichter und Leitstellen">
+<meta property="og:description" content="Corsica Security übernimmt inhabergeführte Errichter und Notruf- und Serviceleitstellen in Deutschland und führt sie unter ihrem Namen weiter.">
+<meta property="og:image" content="https://corsica-security.de/assets/og-image.jpg">
+<meta property="og:image:secure_url" content="https://corsica-security.de/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Corsica Security: Wir übernehmen Errichter und Leitstellen und führen Ihr Lebenswerk fort.">
+<link rel="canonical" href="https://corsica-security.de/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Corsica Security", "legalName": "Corsica Security GmbH", "url": "https://corsica-security.de/", "logo": "https://corsica-security.de/assets/og-image.jpg", "address": {"@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE"}, "sameAs": ["https://www.linkedin.com/company/corsica-security-gmbh"], "description": "Corsica Security übernimmt inhabergeführte Errichter und Notruf- und Serviceleitstellen in Deutschland und führt sie unter ihrem Namen weiter."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ändert sich am Tag nach der Unterschrift?", "acceptedAnswer": {"@type": "Answer", "text": "Für Kunden und Mitarbeiter nichts. Standort, Team und Ansprechpartner bleiben, Sie führen weiter."}}, {"@type": "Question", "name": "Was passiert mit meinen Mitarbeitern?", "acceptedAnswer": {"@type": "Answer", "text": "Sie bleiben. Wir übernehmen einen Betrieb, um ihn weiterzuführen, nicht um ihn zu verkleinern."}}, {"@type": "Question", "name": "Muss ich bleiben?", "acceptedAnswer": {"@type": "Answer", "text": "In der Regel rund zwei Jahre als Geschäftsführer, zu marktüblichem Gehalt, auf Wunsch auch länger."}}, {"@type": "Question", "name": "Kaufen Sie auch Betriebe ohne eigene Leitstelle?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Errichter sind der Kern. Eine eigene Leitstelle ist ein Plus, keine Bedingung."}}, {"@type": "Question", "name": "Wie vertraulich ist das?", "acceptedAnswer": {"@type": "Answer", "text": "Vor jeder Zahl steht eine Vertraulichkeitsvereinbarung. Ohne Ihre Freigabe sprechen wir mit niemandem, auch nicht mit Mitarbeitern, Kunden oder Lieferanten."}}, {"@type": "Question", "name": "Wer finanziert das?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Gruppe deutscher Unternehmer mit Erfahrung im Buy & Build. Kein Fonds mit fester Laufzeit."}}]}</script>
+</head>
+<body>
+<div class="hinweis" id="hinweis-webinar" hidden><div class="in">
+  <b>16.02.2027:</b> VdS-Webinar zur Unternehmensnachfolge für Errichterbetriebe, mit Tolga Ermis als Referent.
+  <a href="https://bildung.vds.de/de/veranstaltungen/15820" rel="noopener">Zur Anmeldung beim VdS</a>
+  <button type="button" aria-label="Hinweis schließen" onclick="this.parentNode.parentNode.hidden=true;try{sessionStorage.setItem('hinweisWebinar','zu')}catch(e){}">&times;</button>
+</div></div>
+<script>
+(function(){var el=document.getElementById('hinweis-webinar');if(!el)return;var zu=false;try{zu=sessionStorage.getItem('hinweisWebinar')==='zu'}catch(e){}
+if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
+</script>
+
+<header><nav class="nav">
+  <a href="#top" class="brand" aria-label="Corsica Security Startseite"><img src="assets/corsica-wordmark.png" alt="Corsica Security" width="857" height="208"></a>
+  <div class="nav-right"><a class="mail" href="presse/">Presse</a><a class="mail" href="fuer-vermittler/">Für Vermittler</a><a class="tel" href="tel:+491621898219">+49 162 189 8219</a><a class="mail" href="mailto:tolga.ermis@corsica-security.de">tolga.ermis@corsica-security.de</a><a class="btn" href="#kontakt">Gespräch anfragen</a></div>
+</nav></header>
+<a id="top"></a>
+
+<section class="hero" style="padding:0;"><div class="hero-grid">
+  <div class="hero-text">
+    <h1>Wir übernehmen Errichter und Leitstellen und führen Ihr Lebenswerk fort. Kunden und Arbeitsplätze bleiben.</h1>
+    <p class="lede">Corsica Security ist eine Unternehmergruppe für inhabergeführte Sicherheitstechnik in Deutschland. Von Unternehmern für Unternehmer.</p>
+    <div class="cta"><a class="btn" href="#kontakt">Gespräch anfragen</a><a class="btn" href="checkliste/" style="background:transparent; border:1px solid rgba(255,255,255,0.7); color:#fff;">Nachfolge-Checkliste</a><a class="tel" href="tel:+491621898219">oder direkt: +49 162 189 8219</a></div>
+    <p style="margin-top:24px; font-size:0.95rem; color:rgba(255,255,255,0.8);">Für Berater und Vermittler: <a href="fuer-vermittler/" style="color:#fff; border-bottom:1px solid rgba(255,255,255,0.4);">alles auf einer Seite</a></p>
+  </div>
+  <figure class="hero-img"><img src="assets/tolga-hero.jpg" alt="Tolga Ermis"><figcaption>Tolga Ermis, Gründer und Geschäftsführer</figcaption></figure>
+</div></section>
+<div class="facts"><div class="wrap">
+  <div><b>Wen wir suchen</b><span>Errichter und Leitstellen</span></div>
+  <div><b>Wo</b><span>Deutschland, bundesweit</span></div>
+  <div><b>Wer wir sind</b><span>Unternehmergruppe aus Berlin</span></div>
+</div></div>
+
+<section id="betriebe"><div class="wrap">
+  <div class="head"><p class="label">Welche Betriebe wir suchen</p><h2>Sicherheitstechnik mit Wartungs- und Aufschaltbasis.</h2><p>Wir übernehmen Betriebe, deren Geschäft wir aus eigener Erfahrung kennen. Damit Sie nicht raten müssen, steht hier, was zu uns passt und was nicht.</p></div>
+  <div class="two">
+    <div class="box"><h3>Passt</h3><ul>
+      <li>Errichter elektronischer Sicherheitstechnik: Einbruch- und Brandmeldeanlagen, Video, Zutritt, Perimeter</li>
+      <li>Notruf- und Serviceleitstellen, idealerweise zertifiziert, auch mit Interventionsdienst</li>
+      <li>Wartungs-, Service- und Aufschaltverträge als Basis des Geschäfts</li>
+      <li>Bevorzugt 1 bis 20 Mio. Euro Umsatz, 5 bis 100 Mitarbeiter. Kleiner oder größer ist kein Ausschluss.</li>
+      <li>Inhaber, die eine Nachfolge oder einen Partner suchen und eine Übergangszeit mitgehen</li>
+    </ul></div>
+    <div class="box"><h3>Passt nicht</h3><ul>
+      <li>Bewachung ohne eigene Leitstelle</li>
+      <li>Löschanlagen und baulicher Brandschutz</li>
+      <li>Reiner Handel, reine Planungsbüros</li>
+      <li>Betriebe, die fast nur Projektgeschäft haben</li>
+      <li>Sanierungsfälle und Inhaber, die am Tag der Unterschrift gehen wollen</li>
+    </ul><p class="note">Wenn Sie unsicher sind, ob Ihr Betrieb passt, rufen Sie an. Das ist schnell geklärt. Für Berater und Vermittler: <a href="/fuer-vermittler/" style="text-decoration:underline;">alles auf einer Seite</a> und das <a href="assets/Corsica_Ankaufsprofil.pdf" style="text-decoration:underline;">Ankaufsprofil als PDF</a>.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="bleibt"><div class="wrap">
+  <div class="head"><p class="label">Was bleibt. Was dazukommt.</p><h2>Ihr Betrieb bleibt Ihr Betrieb.</h2><p>Für Ihre Kunden und Mitarbeiter ändert sich am Tag nach der Unterschrift nichts. Was sich ändert, ist der Rückhalt, den Sie im Rücken haben.</p></div>
+  <div class="two">
+    <div class="box"><h3>Was bleibt</h3><ul>
+      <li>Standort und Ihr Ruf in der Region</li>
+      <li>Ihr Team und die Ansprechpartner, die Ihre Kunden kennen</li>
+      <li>Ihre Kunden, Schutzobjekte und Abläufe</li>
+    </ul><p class="note">Sie führen den Betrieb in der Übergangszeit weiter, in der Regel rund zwei Jahre, auf Wunsch auch länger.</p></div>
+    <div class="box dark"><h3>Was dazukommt</h3><ul>
+      <li>Kapital für Wachstum, Nachfolge und größere Aufträge</li>
+      <li>Einkaufskonditionen einer Gruppe bei Herstellern, Distributoren, Software und Versicherern</li>
+      <li>Rückhalt bei Recruiting, Verwaltung, IT und Zertifizierung</li>
+      <li>Feste Verzinsung über Marktniveau: Ein Teil des Kaufpreises bleibt als Vorzugsbeteiligung in der Gruppe investiert, die Verzinsung steigt mit dem Wachstum Ihres Betriebs</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="unterschied"><div class="wrap">
+  <div class="head"><p class="label">Was uns von anderen Käufern unterscheidet</p><h2>Bei Corsica sind Sie Partner, kein Zukauf.</h2></div>
+  <div class="diff">
+    <div><h3>Unternehmer, keine Konzernmanager und keine Fondsmanager.</h3><p>Unser Gründer Tolga Ermis war Ingenieur in der Automobilbranche und hat dann ein Unternehmen in der Sicherheitsbranche gegründet und geführt. Wir wissen, was es heißt, Kunden zu gewinnen, Leute zu halten und für alles geradezustehen. Und wir wissen, dass man einen Verkauf frühzeitig vorbereiten muss. Deshalb sprechen wir mit Ihnen auf Augenhöhe.</p></div>
+    <div><h3>Aus der Branche.</h3><p>Seit 2019 arbeiten wir mit Leitstellen und Errichtern. Wir kennen Ihr Geschäft und die Technik, vom Wartungsvertrag bis zur Aufschaltung.</p></div>
+    <div><h3>Errichter und Leitstelle gehören zusammen.</h3><p>Andere Gruppen kommen aus der Bewachung oder kaufen nur Errichter. Wir bringen beide zusammen: Das bringt Ihrem Betrieb Aufschaltungen und wiederkehrenden Umsatz.</p></div>
+    <div><h3>Ein Ansprechpartner, kurze Wege.</h3><p>Sie verschwinden nicht in einer Konzernmaschine. Entschieden wird in Berlin, von den Menschen, mit denen Sie sprechen, ohne Investmentkomitee und ohne Beraterprozesse. Auch Betriebe ab 15 Mitarbeitern sind uns nicht zu klein.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="ablauf"><div class="wrap">
+  <div class="head"><p class="label">So läuft es ab</p><h2>Sechs Schritte, schnell und klar. Nach jedem Schritt wissen Sie, woran Sie sind.</h2></div>
+  <div class="steps">
+    <div class="step"><div class="t">SCHRITT 1</div><b>Erstgespräch</b><p>Per Video oder Telefon, 30 Minuten. Ohne Unterlagen, ohne Verpflichtung.</p></div>
+    <div class="step"><div class="t">SCHRITT 2</div><b>Vertraulichkeit</b><p>Vertraulichkeitsvereinbarung, beidseitig. Ohne Ihre Freigabe sprechen wir mit niemandem.</p></div>
+    <div class="step"><div class="t">SCHRITT 3</div><b>Unterlagen</b><p>Drei Jahresabschlüsse und eine Beschreibung des Betriebs. Mehr brauchen wir fürs Erste nicht.</p></div>
+    <div class="step"><div class="t">SCHRITT 4</div><b>Persönliches Treffen</b><p>Bei Ihnen im Betrieb. Wir lernen uns kennen und sprechen über Ihre Zahlen und Ihre Vorstellungen.</p></div>
+    <div class="step"><div class="t">SCHRITT 5</div><b>Indikatives Angebot</b><p>Schriftlich, mit klarer Aufteilung von Sofortzahlung und späterem Anteil.</p></div>
+    <div class="step"><div class="t">SCHRITT 6</div><b>Prüfung und Übergabe</b><p>Wir prüfen, was für die Entscheidung nötig ist. Dann Notar und geordnete Übergabe.</p></div>
+  </div>
+  <div class="method"><h3>Wie wir rechnen</h3><p>Grundlage ist Ihr bereinigter Gewinn (EBITDA) im Schnitt der letzten drei Jahresabschlüsse: Inhabergehalt marktüblich angesetzt, Einmaleffekte und private Kosten herausgerechnet. Darauf kommt ein Faktor, der von Größe, wiederkehrenden Erlösen, Team und Inhaberabhängigkeit abhängt. Den größten Teil des Kaufpreises erhalten Sie beim Abschluss. Eine konkrete Zahl nennen wir erst, wenn wir Ihre Unterlagen gesehen haben. Vorher wäre sie geraten.</p></div>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <div class="head"><p class="label">Wer dahintersteht</p><h2>Ein Gründer aus der Branche. Zwei Gesellschafter, die selbst Gruppen aufgebaut haben.</h2></div>
+  <div class="people">
+    <div class="person lead"><img src="assets/portrait.jpg" alt="Tolga Ermis" style="object-position:center 40%;"><div class="m"><span class="role">Gründer &amp; Geschäftsführer</span><b>Tolga Ermis</b><p>Wirtschaftsingenieur und Unternehmer, Gründer von promiseQ, danach Vertriebsleiter Europa bei einem US-Anbieter für Video-KI. Seit 2019 in der Sicherheitsbranche. Ihr Ansprechpartner vom ersten Gespräch bis zur Übergabe.</p></div></div>
+    <div class="person"><img src="assets/abbas.jpg" alt="Abbas Hajizadeh"><div class="m"><span class="role">Gründungsgesellschafter</span><b>Abbas Hajizadeh</b><p>15 Jahre Private Equity, rund 750 Mio. Euro in deutsche Unternehmen investiert. Gründer von Latentine (Künstliche Intelligenz).</p></div></div>
+    <div class="person"><img src="assets/philip.jpg" alt="Philip Trockels"><div class="m"><span class="role">Gründungsgesellschafter</span><b>Philip Trockels</b><p>Gründer und Geschäftsführer von felmo, über 200 Mitarbeiter an 25 Standorten. Unternehmer in regulierten Dienstleistungen.</p></div></div>
+  </div>
+  <div class="company"><p>Corsica Security ist finanziert durch eine Gruppe deutscher Unternehmer mit Erfahrung im Buy &amp; Build. Kein Fonds mit fester Laufzeit.</p></div>
+</div></section>
+
+<section class="alt" id="name"><div class="wrap">
+  <div class="head"><p class="label">Warum Corsica</p><h2>Warum wir Corsica heißen</h2></div>
+  <div class="name-grid">
+    <div>
+      <p>Korsika wollten viele haben, halten konnte die Insel kaum jemand. Das Landesinnere ist Gebirge und Macchia. Wer nur die Küste hatte, kam da nicht weit. Die Leute vor Ort kannten jeden Weg.</p>
+      <p><b>So sehen wir unsere Betriebe:</b> Sicherheit macht man vor Ort, mit Leuten, die ihre Region und ihre Kunden seit Jahren kennen. Davon wollen wir viele in Deutschland zusammenbringen. Die Betriebe bleiben vor Ort.</p>
+      <p><b>An der Küste standen Wachtürme.</b> Sah ein Posten ein fremdes Schiff, zündete er ein Feuer an, der nächste Turm gab es weiter, und kurz darauf wusste die ganze Küste Bescheid. Bei uns ist das die Leitstelle: Was ein Betrieb beim Kunden einbaut, wird auf eine Leitstelle aus der Gruppe aufgeschaltet.</p>
+      <p><b>Und die Korsen haben zusammengehalten.</b> Das ist für uns der wichtigste Teil, denn am Ende machen die Teams den Betrieb.</p>
+      <p>Unser Ziel: die führende Gruppe für Sicherheitstechnik in Deutschland.</p>
+    </div>
+    <figure class="tuerme" aria-label="Genuesische Wachtürme auf Korsika geben nachts ein Feuersignal von Turm zu Turm weiter">
+    <svg viewBox="0 0 800 600" role="img" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="tw-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0b1a26"/><stop offset="0.62" stop-color="#132c3d"/><stop offset="1" stop-color="#0f2733"/>
+        </linearGradient>
+        <linearGradient id="tw-sea" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0f2733"/><stop offset="1" stop-color="#08151e"/>
+        </linearGradient>
+        <radialGradient id="tw-glow"><stop offset="0" stop-color="#f3c979" stop-opacity=".9"/><stop offset=".35" stop-color="#c6a15b" stop-opacity=".35"/><stop offset="1" stop-color="#c6a15b" stop-opacity="0"/></radialGradient>
+        <linearGradient id="tw-stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a8f96"/><stop offset=".55" stop-color="#6c727a"/><stop offset="1" stop-color="#454b53"/></linearGradient>
+        <linearGradient id="tw-refl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6a15b" stop-opacity=".55"/><stop offset="1" stop-color="#c6a15b" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect width="800" height="600" fill="url(#tw-sky)"/>
+      <g fill="#e8dcc2" opacity=".7">
+        <circle cx="62" cy="58" r="1.2"/><circle cx="148" cy="112" r=".9"/><circle cx="231" cy="44" r="1.4"/><circle cx="318" cy="96" r=".8"/><circle cx="402" cy="36" r="1.1"/><circle cx="471" cy="128" r=".9"/><circle cx="545" cy="62" r="1.3"/><circle cx="633" cy="104" r=".8"/><circle cx="702" cy="40" r="1.2"/><circle cx="760" cy="146" r=".9"/><circle cx="95" cy="178" r=".8"/><circle cx="356" cy="170" r="1"/><circle cx="588" cy="186" r=".8"/><circle cx="688" cy="212" r="1"/>
+      </g>
+      <!-- Gebirge im Inland -->
+      <path d="M0 330 L70 270 L120 300 L190 228 L250 286 L320 240 L390 296 L450 252 L520 300 L590 236 L660 290 L730 258 L800 300 L800 400 L0 400Z" fill="#1b3a4d" opacity=".7"/>
+      <path d="M0 360 L90 312 L160 340 L240 300 L320 344 L420 306 L510 350 L600 312 L690 346 L800 320 L800 410 L0 410Z" fill="#163243"/>
+      <!-- Meer -->
+      <rect y="400" width="800" height="200" fill="url(#tw-sea)"/>
+      <g stroke="#2b4b5e" stroke-width="1.2" opacity=".8"><line x1="40" y1="452" x2="170" y2="452"/><line x1="250" y1="478" x2="380" y2="478"/><line x1="470" y1="512" x2="640" y2="512"/><line x1="90" y1="540" x2="260" y2="540"/><line x1="560" y1="560" x2="720" y2="560"/></g>
+      <!-- Signalweg -->
+      <path id="tw-path" d="M124 330 Q 200 268 312 300 Q 430 214 566 236" fill="none" stroke="#c6a15b" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" opacity=".75"/>
+      <path d="M566 236 Q 690 190 800 214" fill="none" stroke="#c6a15b" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" opacity=".35"/>
+      <!-- Felsen und Tuerme -->
+      <path d="M60 420 Q 92 368 124 362 Q 160 368 190 420Z" fill="#0c1d27"/>
+      <g transform="translate(124 340)"><rect x="-7" y="0" width="14" height="26" fill="url(#tw-stone)"/><rect x="-9" y="-3" width="18" height="4" fill="#7d838b"/></g>
+      <path d="M220 424 Q 262 330 312 320 Q 360 332 404 424Z" fill="#0c1d27"/>
+      <g transform="translate(312 300)"><rect x="-11" y="0" width="22" height="24" fill="url(#tw-stone)"/><rect x="-14" y="-5" width="28" height="6" fill="#7d838b"/><rect x="-3" y="9" width="5" height="8" rx="2" fill="#1b2a33"/></g>
+      <path d="M420 432 Q 480 290 566 276 Q 650 290 720 432Z" fill="#0c1d27"/>
+      <g transform="translate(566 236)"><rect x="-21" y="2" width="42" height="40" fill="url(#tw-stone)"/><path d="M-26 -6 h8 v-6 h6 v6 h8 v-6 h8 v6 h8 v-6 h6 v6 h8 v9 h-52Z" fill="#7d838b"/><rect x="-4" y="14" width="8" height="13" rx="4" fill="#1b2a33"/></g>
+      <!-- Feuer -->
+      <g class="tw-fire tw-f1"><circle cx="124" cy="334" r="30" fill="url(#tw-glow)"/><circle cx="124" cy="334" r="3.5" fill="#ffe1a0"/></g>
+      <g class="tw-fire tw-f2"><circle cx="312" cy="292" r="48" fill="url(#tw-glow)"/><circle cx="312" cy="292" r="5" fill="#ffe1a0"/></g>
+      <g class="tw-fire tw-f3"><circle cx="566" cy="216" r="78" fill="url(#tw-glow)"/><path d="M566 196 C 574 206 576 214 566 224 C 556 214 558 206 566 196Z" fill="#ffd27a"/><path d="M566 204 C 570 210 571 214 566 220 C 561 214 562 210 566 204Z" fill="#fff1c8"/></g>
+      <!-- Spiegelung -->
+      <g><line x1="119" y1="432" x2="135" y2="432" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.40"/>
+      <line x1="114" y1="443" x2="128" y2="443" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.30"/>
+      <line x1="122" y1="454" x2="132" y2="454" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.20"/>
+      <line x1="117" y1="465" x2="125" y2="465" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.10"/>
+      <line x1="302" y1="436" x2="328" y2="436" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.50"/>
+      <line x1="297" y1="447" x2="321" y2="447" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.43"/>
+      <line x1="305" y1="458" x2="325" y2="458" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.36"/>
+      <line x1="300" y1="469" x2="318" y2="469" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.29"/>
+      <line x1="308" y1="480" x2="322" y2="480" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.21"/>
+      <line x1="303" y1="491" x2="315" y2="491" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.14"/>
+      <line x1="311" y1="502" x2="319" y2="502" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.07"/>
+      <line x1="547" y1="444" x2="591" y2="444" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.70"/>
+      <line x1="543" y1="455" x2="583" y2="455" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.64"/>
+      <line x1="550" y1="466" x2="588" y2="466" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.57"/>
+      <line x1="546" y1="477" x2="580" y2="477" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.51"/>
+      <line x1="554" y1="488" x2="584" y2="488" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+      <line x1="549" y1="499" x2="577" y2="499" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.38"/>
+      <line x1="557" y1="510" x2="581" y2="510" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.32"/>
+      <line x1="553" y1="521" x2="573" y2="521" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.25"/>
+      <line x1="561" y1="532" x2="577" y2="532" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.19"/>
+      <line x1="556" y1="543" x2="570" y2="543" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.13"/>
+      <line x1="564" y1="554" x2="574" y2="554" stroke="#e0b867" stroke-width="3" stroke-linecap="round" opacity="0.06"/></g>
+      <!-- wanderndes Signal -->
+      <circle class="tw-spark" r="4" fill="#ffe1a0"><animateMotion dur="5s" repeatCount="indefinite" rotate="auto"><mpath href="#tw-path"/></animateMotion></circle>
+    </svg>
+    <figcaption>Genuesische Wachtürme, Korsika, ab dem 16. Jahrhundert. Sah ein Posten ein Schiff, gab er Feuer an den nächsten Turm weiter.</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section class="alt" id="fragen"><div class="wrap">
+  <div class="head"><p class="label">Fragen, die uns Inhaber stellen</p><h2>Kurz beantwortet. Der Rest gehört in ein Gespräch.</h2></div>
+  <div class="qa">
+    <div><b>Was ändert sich am Tag nach der Unterschrift?</b><p>Für Kunden und Mitarbeiter nichts. Standort, Team und Ansprechpartner bleiben, Sie führen weiter.</p></div>
+    <div><b>Was passiert mit meinen Mitarbeitern?</b><p>Sie bleiben. Wir übernehmen einen Betrieb, um ihn weiterzuführen, nicht um ihn zu verkleinern.</p></div>
+    <div><b>Muss ich bleiben?</b><p>In der Regel rund zwei Jahre als Geschäftsführer, zu marktüblichem Gehalt, auf Wunsch auch länger.</p></div>
+    <div><b>Kaufen Sie auch Betriebe ohne eigene Leitstelle?</b><p>Ja. Errichter sind der Kern. Eine eigene Leitstelle ist ein Plus, keine Bedingung.</p></div>
+    <div><b>Wie vertraulich ist das?</b><p>Vor jeder Zahl steht eine Vertraulichkeitsvereinbarung. Ohne Ihre Freigabe sprechen wir mit niemandem, auch nicht mit Mitarbeitern, Kunden oder Lieferanten.</p></div>
+    <div><b>Wer finanziert das?</b><p>Eine Gruppe deutscher Unternehmer mit Erfahrung im Buy &amp; Build. Kein Fonds mit fester Laufzeit.</p></div>
+  </div>
+</div></section>
+
+<section id="themen"><div class="wrap">
+<div class="head"><p class="label">Mehr zum Thema</p><h2>Für Ihre Situation genauer erklärt.</h2></div>
+<div class="themen">
+  <a class="thema" href="sicherheitsfirma-verkaufen/"><b>Sicherheitsfirma verkaufen</b><span>Wie ein Verkauf abläuft, was den Wert bestimmt und was bei uns bleibt.</span><i>Weiterlesen ›</i></a>
+  <a class="thema" href="errichter-nachfolge/"><b>Nachfolge im Errichterbetrieb</b><span>Drei Wege, woran Übergaben scheitern und was Sie heute schon tun können.</span><i>Weiterlesen ›</i></a>
+  <a class="thema" href="leitstelle-verkaufen/"><b>Leitstelle verkaufen</b><span>Aufschaltungen, Zertifizierung, Personal: worauf es bei der Übergabe ankommt.</span><i>Weiterlesen ›</i></a>
+  <a class="thema" href="unternehmenswert-errichter/"><b>Was einen Betrieb wertvoll macht</b><span>Fünf Punkte, auf die ein Nachfolger schaut, und was Sie heute daran tun können.</span><i>Weiterlesen ›</i></a>
+  <a class="thema" href="vds-anerkennung-nachfolge/"><b>VdS-Anerkennung und Nachfolge</b><span>Warum Anerkennungen an Personen hängen und wie Sie das vor einer Übergabe lösen.</span><i>Weiterlesen ›</i></a>
+  <a class="thema" href="nach-dem-verkauf/"><b>Nach dem Verkauf</b><span>Wie lange Sie bleiben, was Sie Ihren Mitarbeitern sagen und wann.</span><i>Weiterlesen ›</i></a>
+  <a class="thema" href="leitfaden/"><b>Nachfolge-Leitfaden</b><span>Zeitplan, Wege, was Käufer prüfen und welche Unterlagen Sie brauchen. 15 Seiten als PDF.</span><i>Weiterlesen ›</i></a>
+  <a class="thema" href="presse/"><b>Presse und Vorträge</b><span>Wo wir über Nachfolge in der Sicherheitstechnik schreiben und sprechen.</span><i>Zur Übersicht ›</i></a>
+</div>
+</div></section>
+
+<section class="alt" id="vermittler"><div class="wrap">
+<style>
+#vermittler .vgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:start}
+#vermittler ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#vermittler li{padding-left:18px;position:relative;color:var(--ink-soft,#3b464d)}
+#vermittler li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+#vermittler .vknoepfe{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:22px}
+#vermittler .vknoepfe .btn{width:auto;margin-top:0}
+#vermittler .vknoepfe a.pdf{text-decoration:underline;font-weight:600}
+@media (max-width:800px){#vermittler .vgrid{grid-template-columns:1fr;gap:20px}}
+</style>
+<div class="vgrid">
+  <div>
+    <p class="label">Für Berater und Vermittler</p>
+    <h2>Sie kennen einen Inhaber, der übergeben will?</h2>
+    <p style="margin-top:14px;">Viele Übergaben beginnen mit einem Hinweis von außen. Ein Name genügt. Kontakt zum Inhaber nehmen wir nur mit seinem Einverständnis auf, und Sie bleiben eingebunden, solange er das möchte.</p>
+    <div class="vknoepfe"><a class="btn" href="fuer-vermittler/">Alles für Vermittler</a><a class="pdf" href="assets/Corsica_Ankaufsprofil.pdf">Ankaufsprofil als PDF</a></div>
+  </div>
+  <ul>
+    <li>Nachfolge- und M&amp;A-Berater, Unternehmensmakler</li>
+    <li>Steuerberater, Wirtschaftsprüfer, Rechtsanwälte und Notare</li>
+    <li>Banken und Sparkassen</li>
+    <li>Kammern, Nachfolgebörsen und Nachfolgemoderatoren</li>
+    <li>Hersteller, Großhändler und Versicherer</li>
+    <li>Kollegen aus der Branche</li>
+  </ul>
+</div>
+</div></section>
+
+<section class="contact" id="kontakt"><div class="wrap contact-grid">
+  <div>
+    <p class="label" style="color:var(--accent);">Kontakt</p>
+    <h2>Ein erstes Gespräch genügt.</h2>
+    <p style="margin-top:14px;">Sie müssen nicht verkaufsbereit sein. Es reicht, wenn Nachfolge, Wachstum oder Entlastung für Ihren Betrieb ein Thema werden könnten.</p>
+    <div class="direct">Tolga Ermis<br><a href="tel:+491621898219">+49 162 189 8219</a><br><a href="mailto:tolga.ermis@corsica-security.de">tolga.ermis@corsica-security.de</a></div>
+    <p class="small">Corsica Security GmbH · Pflügerstraße 18 · 12047 Berlin<br>Antwort in der Regel innerhalb von 48 Stunden. <br>Für Inhaber: <a href="checkliste/">Nachfolge-Checkliste</a><br>Für Berater und Vermittler: <a href="ankaufsprofil/">Ankaufsprofil</a> (<a href="assets/Corsica_Ankaufsprofil.pdf">PDF</a>)</p>
+  </div>
+  <form name="kontakt" method="POST" action="kontakt.php" accept-charset="UTF-8">
+    <p id="formhint" hidden style="color:#f3d38a; font-size:0.9rem; margin-bottom:12px;"></p>
+    <p style="display:none;"><label>Website<input name="website"></label></p>
+    <label for="f1">Firma</label><input id="f1" name="firma" type="text">
+    <label for="f2">Ihr Name</label><input id="f2" name="name" type="text" required>
+    <label for="f3">Telefon oder E-Mail</label><input id="f3" name="kontakt" type="text" required>
+    <label for="f4">Worum geht es? (optional)</label><textarea id="f4" name="nachricht"></textarea>
+    <label class="chk"><input type="checkbox" name="datenschutz" required><span>Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage gespeichert werden. Hinweise in der <a href="datenschutz.html" style="text-decoration:underline;">Datenschutzerklärung</a>.</span></label>
+    <button class="btn" type="submit">Rückruf anfragen</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap foot">
+  <span>© 2026 Corsica Security GmbH · Amtsgericht Charlottenburg, HRB 290257 B · Stand November 2026</span>
+  <span><a href="presse/">Presse</a> · <a href="fuer-vermittler/">Für Vermittler</a> · <a href="sicherheitsfirma-verkaufen/">Sicherheitsfirma verkaufen</a> · <a href="errichter-nachfolge/">Nachfolge im Errichterbetrieb</a> · <a href="leitstelle-verkaufen/">Leitstelle verkaufen</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+</div></footer>
+<script>
+(function(){var q=new URLSearchParams(location.search).get("fehler");if(!q)return;var h=document.getElementById("formhint");if(!h)return;h.hidden=false;h.textContent=q==="1"?"Bitte Name, eine Kontaktmöglichkeit und das Häkchen zum Datenschutz ausfüllen.":"Das Formular konnte gerade nicht gesendet werden. Rufen Sie an oder schreiben Sie an tolga.ermis@corsica-security.de.";})();
+</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ihr Unternehmenswert-Check | Corsica Security</title>
+<link rel="canonical" href="https://corsica-security.de/unternehmenswert-check/">
+<link rel="icon" type="image/png" href="/assets/favicon-96.png">
+<!-- ENTWURF 24.11.2026, nicht hochgeladen. Vor dem Upload von Tolga zu pruefen: jede Aussage zum Ablauf. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<style>
+:root { --ink:#141b20; --ink-soft:#3b464d; --muted:#6a747b; --line:#dfe3e6; --bg:#fff; --bg-alt:#f3f5f6; --navy:#0f2733; --accent:#c6a15b; --accent-deep:#a8843f; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; font-size:16px; -webkit-font-smoothing:antialiased; }
+a { color:inherit; }
+.wrap { max-width:860px; margin:0 auto; padding:0 24px; }
+header { background:var(--navy); }
+header .wrap { display:flex; align-items:center; justify-content:space-between; height:68px; }
+header img { height:28px; width:auto; display:block; }
+header .tel { color:#fff; font-weight:600; text-decoration:none; font-size:0.95rem; }
+.hero { background:var(--navy); color:#fff; padding:36px 0 40px; border-top:1px solid rgba(255,255,255,0.08); }
+.label { font-size:0.76rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:10px; }
+h1 { font-size:clamp(1.7rem,3.6vw,2.3rem); line-height:1.15; }
+.hero p { color:rgba(255,255,255,0.85); margin-top:12px; max-width:62ch; }
+main .wrap { padding-top:32px; padding-bottom:36px; display:grid; gap:30px; }
+section h2 { font-size:1.02rem; color:var(--navy); margin-bottom:10px; padding-bottom:6px; border-bottom:2px solid var(--accent); }
+section p, section li { color:var(--ink-soft); font-size:0.97rem; }
+section ul { list-style:none; display:grid; gap:6px; }
+section li { padding-left:16px; position:relative; }
+section li::before { content:""; position:absolute; left:0; top:0.62em; width:6px; height:6px; background:var(--accent); border-radius:50%; }
+.item { display:grid; grid-template-columns:120px 1fr; gap:6px 18px; padding:12px 0; border-bottom:1px solid var(--line); }
+.item:last-child { border-bottom:0; }
+.item .when { color:var(--muted); font-size:0.88rem; padding-top:2px; }
+.item b { color:var(--navy); }
+.item a { color:var(--accent-deep); font-weight:600; text-decoration:none; }
+.box { background:var(--navy); color:#fff; border-radius:6px; padding:18px 20px; }
+.box h2 { color:#fff; border-color:var(--accent); }
+.box p { color:rgba(255,255,255,0.88); }
+.box a { color:#fff; font-weight:600; }
+.contact { display:flex; gap:18px; align-items:center; }
+.contact img { width:72px; height:72px; border-radius:50%; object-fit:cover; }
+.contact b { color:var(--navy); }
+footer { background:var(--navy); color:rgba(255,255,255,0.7); font-size:0.85rem; padding:18px 0; }
+footer a { color:rgba(255,255,255,0.85); }
+@media (max-width:700px) { .item { grid-template-columns:1fr; } header .tel { display:none; } }
+
+.cta { display:inline-block; background:var(--accent); color:var(--navy); font-weight:700; text-decoration:none; padding:11px 18px; border-radius:6px; margin-top:14px; }
+section h3 { font-size:0.98rem; color:var(--navy); margin:14px 0 4px; }
+.faq p { margin-bottom:10px; }
+
+.status{display:flex;gap:12px;align-items:center;color:var(--ink-soft)}
+.spin{width:18px;height:18px;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:dreh 0.9s linear infinite;flex:none}
+@keyframes dreh{to{transform:rotate(360deg)}}
+.spanne{background:var(--bg-alt);border-left:4px solid var(--accent);padding:18px 22px;border-radius:0 6px 6px 0}
+.spanne .label{color:var(--accent-deep);margin-bottom:4px}
+.spanne .wert{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.6rem,4vw,2.1rem);font-weight:700;color:var(--navy);line-height:1.2}
+.spanne p{margin-top:10px;font-size:0.92rem}
+.klein{font-size:0.88rem;color:var(--muted)}
+.box .cta{margin-top:12px}
+.box .tel{color:#fff;font-weight:600;text-decoration:none;margin-left:16px;white-space:nowrap}
+.contact.hell{margin-top:6px}
+.contact.hell span{display:block;color:var(--ink-soft);font-size:0.92rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a href="/" aria-label="Corsica Security"><img src="/assets/corsica-wordmark.png" alt="Corsica Security" width="857" height="208"></a>
+  <a class="tel" href="tel:+491621898219">+49 162 189 8219</a>
+</div></header>
+<div class="hero"><div class="wrap">
+  <div class="label">Unternehmenswert-Check</div>
+  <h1 id="titel">Ihr Ergebnis</h1>
+  <p id="unterzeile">Danke, dass Sie Ihre Mailadresse bestätigt haben.</p>
+</div></div>
+<main><div class="wrap">
+  <section id="laden"><div class="status"><div class="spin" aria-hidden="true"></div><p>Einen Moment bitte, wir werten Ihre Angaben aus.</p></div></section>
+
+  <section id="ergebnis" hidden>
+    <div class="spanne" id="spanne-box">
+      <div class="label">Ihre Spanne</div>
+      <div class="wert" id="spanne"></div>
+      <p>Unternehmenswert ohne Kasse und Schulden, gerechnet auf Ihr angegebenes Ergebnis. Das ist eine Orientierung und kein Angebot. Ein Angebot machen wir erst, wenn wir die Zahlen und den Betrieb kennen. Wir rechnen mit dem bereinigten Ergebnis: mit marktüblichem Gehalt für die Geschäftsführung und marktüblicher Miete, ohne einmalige Posten.</p>
+    </div>
+  </section>
+  <section id="warum-box" hidden><h2>Warum Ihr Betrieb dort liegt</h2><ul id="warum"></ul></section>
+  <section id="ausserhalb" hidden><h2>Ihr Ergebnis</h2><p>Nach Ihren Angaben liegt Ihr Betrieb außerhalb des Rahmens, für den wir eine Spanne nennen können. Das ist kein Urteil über Ihren Betrieb. Sprechen Sie uns gern an, dann schauen wir es uns gemeinsam an.</p></section>
+  <section id="hebel-box" hidden><h2>Ihre drei Werthebel</h2><ul id="hebel"></ul></section>
+
+  <section id="weiter" hidden>
+    <div class="box">
+      <h2>Wie es weitergehen kann</h2>
+      <p>Wenn Sie über das Ergebnis sprechen möchten: 30 Minuten am Telefon oder per Video mit Tolga Ermis, vertraulich und ohne Verpflichtung.</p>
+      <a class="cta" href="/termin/">Termin wählen</a><a class="tel" href="tel:+491621898219">+49 162 189 8219</a>
+    </div>
+    <p class="klein" style="margin-top:14px">Das Ergebnis haben wir Ihnen zusätzlich per Mail geschickt. Was nach Steuern bei Ihnen ankommt, hängt von Ihrer persönlichen Situation ab. Binden Sie Ihren Steuerberater früh ein.</p>
+  </section>
+
+  <section id="hinweis" hidden><h2 id="hinweis-titel" hidden></h2><p id="hinweis-text"></p>
+    <p style="margin-top:14px"><a class="cta" id="hinweis-link" href="/unternehmenswert-check/">Zum Unternehmenswert-Check</a></p></section>
+
+  <section>
+    <div class="contact hell">
+      <img src="/assets/portrait.jpg" alt="Tolga Ermis" width="72" height="72">
+      <div><b>Tolga Ermis</b><span>Corsica Security GmbH, Berlin</span><span><a href="mailto:tolga.ermis@corsica-security.de">tolga.ermis@corsica-security.de</a></span></div>
+    </div>
+  </section>
+</div></main>
+<script>
+(function(){
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbwE-XOLXHL0JzcD2p2CJV63wbU7HzBnxd_pSXTOCKFWSI1-MXvZn-VgfGM2GQKwhguZOw/exec";
+  function $(id){ return document.getElementById(id); }
+  function zeige(id){ $(id).hidden = false; }
+  function mio(v){ return (v/1e6).toFixed(2).replace(/0+$/,"").replace(/\.$/,"").replace(".",","); }
+  function liste(id, a){ var ul = $(id); (a||[]).forEach(function(x){ var li = document.createElement("li"); li.textContent = x; ul.appendChild(li); }); }
+  function hinweis(titel, text, unter){ $("laden").hidden = true; $("titel").textContent = titel; $("unterzeile").textContent = unter || ""; $("hinweis-titel").textContent = titel; $("hinweis-text").textContent = text; zeige("hinweis"); }
+  function ergebnis(e, schon){
+    $("laden").hidden = true;
+    if (schon) $("unterzeile").textContent = "Sie hatten Ihre Mailadresse bereits bestätigt. Hier ist Ihr Ergebnis noch einmal.";
+    if (e.spanne){ $("spanne").textContent = mio(e.spanne[0]) + " bis " + mio(e.spanne[1]) + " Mio. Euro"; zeige("ergebnis"); liste("warum", e.erklaerung_aussen); zeige("warum-box"); }
+    else zeige("ausserhalb");
+    liste("hebel", e.hebel); zeige("hebel-box"); zeige("weiter");
+  }
+  var t = (new URLSearchParams(location.search)).get("t") || "";
+  if (!/^[0-9a-f-]{36}$/i.test(t)) { hinweis("Link nicht gefunden", "Diesen Link kennen wir nicht. Bitte prüfen Sie, ob er vollständig aus der Mail übernommen wurde, oder füllen Sie den Check noch einmal aus."); return; }
+  fetch(ENDPOINT + "?format=json&t=" + encodeURIComponent(t), {method:"GET", credentials:"omit", referrerPolicy:"no-referrer"})
+    .then(function(r){ return r.json(); })
+    .then(function(j){
+      if (j && (j.status === "neu" || j.status === "schon") && j.ergebnis) return ergebnis(j.ergebnis, j.status === "schon");
+      if (j && j.status === "schon") return hinweis("Schon bestätigt", "Dieser Link wurde bereits benutzt. Ihr Ergebnis haben wir Ihnen per Mail geschickt.");
+      if (j && j.status === "abgelaufen") return hinweis("Link abgelaufen", "Dieser Link ist älter als sieben Tage. Ihre Angaben haben wir gelöscht. Bitte füllen Sie den Check noch einmal aus.");
+      hinweis("Link nicht gefunden", "Diesen Link kennen wir nicht. Bitte prüfen Sie, ob er vollständig aus der Mail übernommen wurde, oder füllen Sie den Check noch einmal aus.");
+    })
+    .catch(function(){
+      hinweis("Gerade nicht erreichbar", "Die Auswertung ist im Moment nicht erreichbar. Bitte laden Sie die Seite in ein paar Minuten neu. Ihre Angaben bleiben sieben Tage gespeichert.");
+      $("hinweis-link").textContent = "Seite neu laden"; $("hinweis-link").href = location.href;
+    });
+})();
+</script>
+<footer><div class="wrap">Corsica Security GmbH, Pflügerstraße 18, 12047 Berlin &middot; <a href="/impressum.html">Impressum</a> &middot; <a href="/datenschutz.html">Datenschutz</a></div></footer>
+</body>
+</html>
