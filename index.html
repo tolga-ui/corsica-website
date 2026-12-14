@@ -17,6 +17,7 @@ h1,h2,h3 { line-height:1.15; letter-spacing:-0.01em; font-weight:700; }
 h1 { font-size:clamp(1.9rem,3.8vw,2.9rem); }
 h2 { font-size:clamp(1.6rem,3vw,2.3rem); color:var(--navy); }
 h3 { font-size:1.15rem; }
+h1,h2,h3,p,li { text-wrap:pretty; }
 p { color:var(--ink-soft); }
 a { color:inherit; text-decoration:none; }
 .wrap { max-width:var(--max); margin:0 auto; padding:0 24px; }
@@ -34,13 +35,12 @@ header { position:sticky; top:0; z-index:50; background:var(--navy); border-bott
 @media (max-width:760px){ .nav-right .mail, .nav-right .btn{ display:none; } }
 .hero { background:var(--navy); color:#fff; position:relative; overflow:hidden; }
 .hero-grid { display:grid; grid-template-columns:1.1fr 0.9fr; min-height:620px; align-items:stretch; }
-.hero-text { padding:88px 24px 80px; max-width:600px; margin-left:auto; }
-.hero-text h1 { color:#fff; }
+.hero-text { padding:88px 48px 80px max(24px, calc((100vw - var(--max)) / 2 + 24px)); }
 .hero-text p.lede { color:rgba(255,255,255,0.88); font-size:1.15rem; margin-top:26px; max-width:46ch; }
 .hero-text p.lede2 { color:rgba(255,255,255,0.7); font-size:1rem; margin-top:14px; max-width:46ch; padding-left:14px; border-left:2px solid var(--accent); }
-.hero-text h1 { font-size:clamp(2.1rem,4.4vw,3.3rem); max-width:15ch; }
+.hero-text h1 { color:#fff; font-size:clamp(2.1rem,4.4vw,3.3rem); max-width:15ch; }
 .hero-text .cta { margin-top:34px; display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
-.hero-text .cta .tel { color:#fff; font-weight:600; font-size:1.02rem; padding:12px 6px; }
+.hero-text .cta .tel { color:#fff; font-weight:600; font-size:1.02rem; padding:12px 0; }
 .hero-img { position:relative; min-height:420px; }
 .hero-img img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:30% center; filter:saturate(0.7) brightness(0.88); }
 .hero-img::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg, var(--navy) 0%, rgba(15,39,51,0.5) 10%, rgba(15,39,51,0) 28%); }
@@ -96,12 +96,12 @@ section.alt { background:var(--bg-alt); }
 .person p.kontakt a { color:var(--accent-deep); border-bottom:1px solid rgba(168,132,63,0.35); }
 .person p { font-size:0.98rem; margin-top:10px; }
 .person p a { overflow-wrap:anywhere; }
-.people.klein .person { padding:20px 24px; gap:18px; align-items:center; }
+.people.klein .person { padding:20px 24px; gap:18px; align-items:flex-start; }
 .people.klein .bild { flex-basis:64px; width:64px; height:80px; font-size:1.05rem; }
 .people.klein b { font-size:1.05rem; }
 .people.klein p { font-size:0.92rem; margin-top:6px; }
 @media (max-width:860px){ .people{ grid-template-columns:1fr; } }
-@media (max-width:600px){ .person{ flex-direction:column; gap:16px; padding:22px 20px; } .person .bild{ width:80px; height:100px; flex-basis:auto; font-size:1.2rem; } .people.klein .person{ flex-direction:row; align-items:flex-start; padding:18px; } .people.klein .bild{ width:56px; height:70px; flex-basis:56px; font-size:0.95rem; } .people.klein{ margin-top:16px; } }
+@media (max-width:600px){ .person{ gap:16px; padding:20px 18px; } .person .bild{ flex-basis:72px; width:72px; height:90px; font-size:1.1rem; } .people.klein .person{ padding:18px; gap:16px; } .people.klein .bild{ flex-basis:56px; width:56px; height:70px; font-size:0.95rem; } .people.klein{ margin-top:16px; } .person b{ font-size:1.2rem; } .person .role{ font-size:0.68rem; letter-spacing:0.07em; } .people.klein b{ font-size:1.02rem; } }
 .company { margin-top:34px; max-width:900px; color:var(--ink-soft); }
 .company p + p { margin-top:8px; }
 .qa { display:grid; grid-template-columns:1fr 1fr; gap:22px 40px; }
@@ -178,7 +178,7 @@ footer a { color:rgba(255,255,255,0.75); }
 <link rel="canonical" href="https://corsica-security.de/">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Corsica Security", "legalName": "Corsica Security GmbH", "url": "https://corsica-security.de/", "logo": "https://corsica-security.de/assets/og-image.jpg", "address": {"@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE"}, "sameAs": ["https://www.linkedin.com/company/corsica-security-gmbh"], "description": "Corsica Security übernimmt inhabergeführte Errichter und Notruf- und Serviceleitstellen in Deutschland und führt sie unter ihrem Namen weiter."}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ändert sich am Tag nach der Unterschrift?", "acceptedAnswer": {"@type": "Answer", "text": "Für Kunden und Mitarbeiter nichts. Standort, Team und Ansprechpartner bleiben, Sie führen weiter."}}, {"@type": "Question", "name": "Was passiert mit meinen Mitarbeitern?", "acceptedAnswer": {"@type": "Answer", "text": "Sie bleiben. Wir übernehmen einen Betrieb, um ihn weiterzuführen, nicht um ihn zu verkleinern."}}, {"@type": "Question", "name": "Muss ich bleiben?", "acceptedAnswer": {"@type": "Answer", "text": "In der Regel rund zwei Jahre als Geschäftsführer, zu marktüblichem Gehalt, auf Wunsch auch länger."}}, {"@type": "Question", "name": "Kaufen Sie auch Betriebe ohne eigene Leitstelle?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Errichter sind der Kern. Eine eigene Leitstelle ist ein Plus, keine Bedingung."}}, {"@type": "Question", "name": "Wie vertraulich ist das?", "acceptedAnswer": {"@type": "Answer", "text": "Vor jeder Zahl steht eine Vertraulichkeitsvereinbarung. Ohne Ihre Freigabe sprechen wir mit niemandem, auch nicht mit Mitarbeitern, Kunden oder Lieferanten."}}, {"@type": "Question", "name": "Wer finanziert das?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Gruppe deutscher Unternehmer mit Erfahrung im Buy & Build. Kein Fonds mit fester Laufzeit."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ändert sich am Tag nach der Unterschrift?", "acceptedAnswer": {"@type": "Answer", "text": "Für Kunden und Mitarbeiter nichts. Standort, Team und Ansprechpartner bleiben, Sie führen weiter."}}, {"@type": "Question", "name": "Was passiert mit meinen Mitarbeitern?", "acceptedAnswer": {"@type": "Answer", "text": "Sie bleiben. Wir übernehmen einen Betrieb, um ihn weiterzuführen, nicht um ihn zu verkleinern."}}, {"@type": "Question", "name": "Muss ich bleiben?", "acceptedAnswer": {"@type": "Answer", "text": "Sie bleiben in der Regel rund zwei Jahre Geschäftsführer, zu marktüblichem Gehalt. Die Übergabe insgesamt dauert zwei bis vier Jahre."}}, {"@type": "Question", "name": "Kaufen Sie auch Betriebe ohne eigene Leitstelle?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Errichter sind der Kern. Eine eigene Leitstelle ist ein Plus, keine Bedingung."}}, {"@type": "Question", "name": "Wie vertraulich ist das?", "acceptedAnswer": {"@type": "Answer", "text": "Vor jeder Zahl steht eine Vertraulichkeitsvereinbarung. Ohne Ihre Freigabe sprechen wir mit niemandem, auch nicht mit Mitarbeitern, Kunden oder Lieferanten."}}, {"@type": "Question", "name": "Wer finanziert das?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Gruppe deutscher Unternehmer mit Erfahrung im Buy & Build. Kein Fonds mit fester Laufzeit."}}]}</script>
 </head>
 <body>
 <div class="hinweis" id="hinweis-webinar" hidden><div class="in">
@@ -240,7 +240,7 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
       <li>Standort und Ihr Ruf in der Region</li>
       <li>Ihr Team und die Ansprechpartner, die Ihre Kunden kennen</li>
       <li>Ihre Kunden, Schutzobjekte und Abläufe</li>
-    </ul><p class="note">Sie führen den Betrieb in der Übergangszeit weiter, in der Regel rund zwei Jahre, auf Wunsch auch länger.</p></div>
+    </ul><p class="note">Sie führen den Betrieb in der Übergangszeit weiter: Sie bleiben in der Regel rund zwei Jahre Geschäftsführer, die Übergabe insgesamt dauert zwei bis vier Jahre.</p></div>
     <div class="box dark"><h3>Was dazukommt</h3><ul>
       <li>Kapital für Wachstum, Nachfolge und größere Aufträge</li>
       <li>Einkaufskonditionen einer Gruppe bei Herstellern, Distributoren, Software und Versicherern</li>
@@ -253,10 +253,10 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
 <section id="unterschied"><div class="wrap">
   <div class="head"><p class="label">Was uns von anderen Käufern unterscheidet</p><h2>Bei Corsica sind Sie Partner, kein Zukauf.</h2></div>
   <div class="diff">
-    <div><h3>Unternehmer, kein Konzern und kein Fonds.</h3><p>Tolga Ermis war Ingenieur in der Automobilbranche und hat dann ein Unternehmen in der Sicherheitsbranche gegründet und geführt. Alain Kaptan kommt aus Private Equity und M&amp;A. Wir wissen, was es heißt, Kunden zu gewinnen, Leute zu halten und für alles geradezustehen. Und wir wissen, dass man einen Verkauf frühzeitig vorbereiten muss. Deshalb sprechen wir mit Ihnen auf Augenhöhe.</p></div>
+    <div><h3>Unternehmer, kein Konzern und kein Fonds.</h3><p>Tolga hat in der Sicherheitsbranche ein eigenes Unternehmen gegründet und geführt. Alain hat viele Jahre Firmenkäufe für Investoren begleitet. Heute kaufen wir als Unternehmer und nicht für einen Fonds. Wir wissen, was es heißt, Kunden zu gewinnen, Leute zu halten und für alles geradezustehen. Und wir wissen, dass man einen Verkauf frühzeitig vorbereiten muss. Deshalb sprechen wir mit Ihnen auf Augenhöhe.</p></div>
     <div><h3>Aus der Branche.</h3><p>Seit 2019 arbeiten wir mit Leitstellen und Errichtern. Wir kennen Ihr Geschäft und die Technik, vom Wartungsvertrag bis zur Aufschaltung.</p></div>
     <div><h3>Errichter und Leitstelle gehören zusammen.</h3><p>Andere Gruppen kommen aus der Bewachung oder kaufen nur Errichter. Wir bringen beide zusammen: Das bringt Ihrem Betrieb Aufschaltungen und wiederkehrenden Umsatz.</p></div>
-    <div><h3>Ein Ansprechpartner, kurze Wege.</h3><p>Sie verschwinden nicht in einer Konzernmaschine. Entschieden wird in Berlin, von den Menschen, mit denen Sie sprechen, ohne Investmentkomitee und ohne Beraterprozesse. Auch Betriebe ab 15 Mitarbeitern sind uns nicht zu klein.</p></div>
+    <div><h3>Feste Ansprechpartner, kurze Wege.</h3><p>Sie verschwinden nicht in einer Konzernmaschine. Sie sprechen mit Tolga und Alain, und wir verhandeln gemeinsam. Entschieden wird in Berlin, von den Menschen, mit denen Sie sprechen, ohne Investmentkomitee und ohne Beraterprozesse. Auch Betriebe ab 15 Mitarbeitern sind uns nicht zu klein.</p></div>
   </div>
 </div></section>
 
@@ -274,10 +274,10 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
 </div></section>
 
 <section id="team"><div class="wrap">
-  <div class="head"><p class="label">Wer dahintersteht</p><h2>Wer wir sind</h2></div>
+  <div class="head"><h2>Wer wir sind</h2><p class="intro">Wir sind zwei Geschäftsführer und führen die Gespräche mit Ihnen gemeinsam. Hinter uns stehen zwei Gesellschafter, die selbst Unternehmen aufgebaut haben.</p></div>
   <div class="people">
-    <div class="person"><span class="bild" aria-hidden="true">TE</span><div class="m"><span class="role">Gründer und Geschäftsführer</span><b>Tolga Ermis</b><p>Tolga Ermis ist Wirtschaftsingenieur und Unternehmer. Seit 2019 arbeitet er mit Leitstellen und Errichtern, zuerst als Gründer von promiseQ. Bei uns ist er Ihr Ansprechpartner vom ersten Gespräch bis zur Übergabe.</p><p class="kontakt"><a href="mailto:tolga.ermis@corsica-security.de">tolga.ermis@corsica-security.de</a></p></div></div>
-    <div class="person"><span class="bild" aria-hidden="true">AK</span><div class="m"><span class="role">Gründer und Geschäftsführer</span><b>Alain Kaptan</b><p>Alain Kaptan war rund zehn Jahre in Private Equity und M&amp;A tätig, bei All Seas Capital, Rothschild und Credit Suisse. Zuletzt hat er für einen Buy-and-Build-Investor das Deutschlandgeschäft aufgebaut. Jedes Angebot an einen Inhaber prüfen wir zu zweit, bevor es rausgeht.</p><p class="kontakt"><a href="mailto:alain@corsica-security.de">alain@corsica-security.de</a></p></div></div>
+    <div class="person"><span class="bild" aria-hidden="true">TE</span><div class="m"><span class="role">Gründer und Geschäftsführer</span><b>Tolga Ermis</b><p>Tolga ist Wirtschaftsingenieur und arbeitet seit 2019 mit Leitstellen und Errichtern, zuerst als Gründer von promiseQ. Wenn Sie uns anrufen, sprechen Sie zuerst mit ihm.</p><p class="kontakt"><a href="mailto:tolga.ermis@corsica-security.de">tolga.ermis@corsica-security.de</a></p></div></div>
+    <div class="person"><span class="bild" aria-hidden="true">AK</span><div class="m"><span class="role">Gründer und Geschäftsführer</span><b>Alain Kaptan</b><p>Alain war rund zehn Jahre in Private Equity und M&amp;A tätig, bei All Seas Capital, Rothschild und Credit Suisse, und hat zuletzt für einen Buy-and-Build-Investor das Deutschlandgeschäft aufgebaut. Die Verhandlungen mit Ihnen führen wir beide gemeinsam.</p><p class="kontakt"><a href="mailto:alain@corsica-security.de">alain@corsica-security.de</a></p></div></div>
   </div>
   <div class="people klein">
     <div class="person"><span class="bild" aria-hidden="true">AH</span><div class="m"><span class="role">Gesellschafter</span><b>Abbas Hajizadeh</b><p>Abbas Hajizadeh hat in 15 Jahren Private Equity rund 750&nbsp;Mio.&nbsp;Euro in deutsche Unternehmen investiert und das KI-Unternehmen Latentine gegründet.</p></div></div>
@@ -369,7 +369,7 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
   <div class="qa">
     <div><b>Was ändert sich am Tag nach der Unterschrift?</b><p>Für Kunden und Mitarbeiter nichts. Standort, Team und Ansprechpartner bleiben, Sie führen weiter.</p></div>
     <div><b>Was passiert mit meinen Mitarbeitern?</b><p>Sie bleiben. Wir übernehmen einen Betrieb, um ihn weiterzuführen, nicht um ihn zu verkleinern.</p></div>
-    <div><b>Muss ich bleiben?</b><p>In der Regel rund zwei Jahre als Geschäftsführer, zu marktüblichem Gehalt, auf Wunsch auch länger.</p></div>
+    <div><b>Muss ich bleiben?</b><p>Sie bleiben in der Regel rund zwei Jahre Geschäftsführer, zu marktüblichem Gehalt. Die Übergabe insgesamt dauert zwei bis vier Jahre.</p></div>
     <div><b>Kaufen Sie auch Betriebe ohne eigene Leitstelle?</b><p>Ja. Errichter sind der Kern. Eine eigene Leitstelle ist ein Plus, keine Bedingung.</p></div>
     <div><b>Wie vertraulich ist das?</b><p>Vor jeder Zahl steht eine Vertraulichkeitsvereinbarung. Ohne Ihre Freigabe sprechen wir mit niemandem, auch nicht mit Mitarbeitern, Kunden oder Lieferanten.</p></div>
     <div><b>Wer finanziert das?</b><p>Eine Gruppe deutscher Unternehmer mit Erfahrung im Buy &amp; Build. Kein Fonds mit fester Laufzeit.</p></div>
