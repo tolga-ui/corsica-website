@@ -48,23 +48,24 @@ section h3 { font-size:0.98rem; color:var(--navy); margin:14px 0 4px; }
 .faq p { margin-bottom:10px; }
 
 .stand { color:var(--muted) !important; font-size:0.85rem !important; }
-.unbenutzt { background:var(--bg-alt); border-left:3px solid var(--accent); border-radius:6px; padding:18px 20px; }
-.unbenutzt h2 { border:0; padding:0; margin:0 0 4px; }
-.unbenutzt h2 ~ h2 { margin-top:14px; }
-.unbenutzt .stand { margin-top:14px; }
+.antwort { background:var(--bg-alt); border-left:3px solid var(--accent); border-radius:6px; padding:18px 20px; }
+.antwort h2 { border:0; padding:0; margin:0 0 4px; }
+.antwort h2 ~ h2 { margin-top:14px; }
+.antwort .stand { margin-top:14px; }
 
-.stand { color:var(--muted) !important; font-size:0.85rem !important; margin-bottom:6px; }
+main section > p + p, main section > p + ul, main section > ul + p { margin-top:10px; }
 </style>
 <style>.artikel{display:block;min-width:0;overflow-wrap:break-word} .artikel>*{margin-bottom:12px} .artikel h2{margin-top:22px} .artikel h3{font-size:1rem;margin-top:14px} .artikel img{max-width:100%;height:auto;display:block} .artikel table{display:block;overflow-x:auto;border-collapse:collapse} .artikel td,.artikel th{border:1px solid var(--line);padding:6px 10px;text-align:left} .artikel ul,.artikel ol{padding-left:20px} .artikel ul{list-style:disc} .artikel ul li{padding-left:0} .artikel ul li::before{display:none} .artikel ol li{padding-left:0} .artikel ol li::before{display:none} main .wrap{grid-template-columns:minmax(0,1fr)}</style>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://corsica-security.de/blog/">
 <meta property="og:title" content="Blog">
 <meta property="og:description" content="Beiträge zu Nachfolge und Übergabe für Errichter der Sicherheitstechnik und Leitstellen.">
+<style>.byline{display:flex;gap:12px;align-items:center}.byline img{width:44px;height:44px;border-radius:50%;object-fit:cover}.byline p{margin:0}.karten{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.karte{border:1px solid var(--line);border-radius:8px;overflow:hidden}.karte img{width:100%;height:150px;object-fit:cover;display:block}.karte div{padding:12px 14px}.karte h2{border:0;padding:0;margin:4px 0 6px}.karte h2 a{text-decoration:none}.knoepfe{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.knoepfe a{margin-top:8px}</style>
 </head>
 <body>
 <header><div class="wrap">
   <a href="/" aria-label="Corsica Security"><img src="/assets/corsica-wordmark.png" alt="Corsica Security" width="857" height="208"></a>
-  <a class="tel" href="tel:+491621898219">+49 162 189 8219</a>
+  <a class="tel" href="tel:+491621898219">+49&nbsp;162&nbsp;189&nbsp;8219</a>
 </div></header>
 <div class="hero"><div class="wrap">
   <div class="label">Blog</div>
@@ -72,13 +73,11 @@ section h3 { font-size:0.98rem; color:var(--navy); margin:14px 0 4px; }
   <p>Beiträge zu Nachfolge und Übergabe für Errichter der Sicherheitstechnik und Leitstellen.</p>
 </div></div>
 <main><div class="wrap">
-  <section>
-    <h2><a href="/alarmanlagenfirma-ohne-nachfolger/">Alarmanlagenfirma ohne Nachfolger: welche Wege bleiben</a></h2>
-    <p class="stand">13. Dezember 2026</p>
-    <p>Kein Nachfolger für Ihre Alarmanlagenfirma? Was mit Wartungsverträgen, Aufschaltungen und Störungsdienst geschieht und welche Wege Ihnen bleiben.</p>
-  </section>
+  <div class="karten">
+    <article class="karte"><a href="/alarmanlagenfirma-ohne-nachfolger/"><img src="/assets/hero-betrieb.jpg" alt="" loading="lazy"></a><div><p class="stand">13. Dezember 2026 &middot; 8 Min. &middot; Nachfolge</p><h2><a href="/alarmanlagenfirma-ohne-nachfolger/">Alarmanlagenfirma ohne Nachfolger: welche Wege bleiben</a></h2><p>Kein Nachfolger für Ihre Alarmanlagenfirma? Was mit Wartungsverträgen, Aufschaltungen und Störungsdienst geschieht und welche Wege Ihnen bleiben.</p></div></article>
+  </div>
 </div></main>
-<footer><div class="wrap">Corsica Security GmbH, Pflügerstraße 18, 12047 Berlin &middot; <a href="/blog/">Blog</a> &middot; <a href="/impressum.html">Impressum</a> &middot; <a href="/datenschutz.html">Datenschutz</a></div></footer>
+<footer><div class="wrap">Corsica Security GmbH, Pflügerstraße 18, 12047 Berlin&nbsp;&middot; <a href="/blog/">Blog</a> &middot; <a href="/impressum.html">Impressum</a> &middot; <a href="/datenschutz.html">Datenschutz</a></div></footer>
 <script data-goatcounter="https://corsica-security.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
