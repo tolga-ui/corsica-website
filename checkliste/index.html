@@ -224,7 +224,7 @@ footer p + p { margin-top:6px; }
       <p>Ich bin Tolga Ermis und arbeite seit 2019 in dieser Branche, zuerst als Gründer von promiseQ, einer KI-Alarmbearbeitung für Leitstellen, danach in der Europa-Leitung eines US-Technologieanbieters. Mit Corsica Security übernehmen wir Errichter und Leitstellen und führen sie unter ihrem Namen weiter.</p>
       <p>Ein Gespräch von 45 Minuten ist unverbindlich und vertraulich. Buchen Sie direkt einen Termin, oder schreiben Sie mir einen kurzen Satz.</p>
       <div class="cta">
-        <a class="btn" href="https://calendar.app.google/epyazHtkKnNoMVPr8" target="_blank" rel="noopener">45 Minuten buchen</a>
+        <a class="btn" id="termin" href="https://calendar.app.google/epyazHtkKnNoMVPr8" target="_blank" rel="noopener">45 Minuten buchen</a>
         <a class="tel" href="mailto:tolga.ermis@corsica-security.de?subject=Nachfolge-Checkliste">Mail an Tolga</a>
         <a class="tel" href="tel:+491621898219">+49 162 189 8219</a>
       </div>
@@ -235,7 +235,7 @@ footer p + p { margin-top:6px; }
 
 <footer><div class="wrap">
   <p>Corsica Security GmbH, Berlin &middot; <a href="/blog/">Blog</a> &middot; <a href="/impressum.html">Impressum</a> &middot; <a href="/datenschutz.html">Datenschutz</a></p>
-  <p class="noprint">Diese Seite zählt Aufrufe und Lesedauer, ohne Cookies. Ihre Markierungen im Selbstcheck bleiben in Ihrem Browser, außer Sie schicken sie selbst per Mail.</p>
+  <p class="noprint">Diese Seite zählt Aufrufe, Lesedauer und Klicks auf den Termin-Knopf, ohne Cookies. Ihre Markierungen im Selbstcheck bleiben in Ihrem Browser, außer Sie schicken sie selbst per Mail.</p>
 </div></footer>
 
 <script>
@@ -251,6 +251,12 @@ footer p + p { margin-top:6px; }
     try { fetch(u, { mode: 'no-cors', keepalive: true }); } catch (e) { new Image().src = u; }
   }
   send('open');
+  // Terminklick melden (Token + b0b0b0); weitergeleitete Links zaehlen nicht auf den urspruenglichen Empfaenger (Tolga 14.12.2026)
+  document.getElementById('termin').addEventListener('click', function () {
+    var q = ORIG.length === 16 && /f0f0f0$/i.test(ORIG) ? 'a0a0a0a0a0' : T.slice(0, 10);
+    var u = EP + '?t=' + q + 'b0b0b0&ev=open&ua=' + encodeURIComponent(navigator.userAgent.slice(0, 120));
+    try { fetch(u, { mode: 'no-cors', keepalive: true }); } catch (e) { new Image().src = u; }
+  });
   var sek = 0, i = 0;
   setInterval(function () {
     if (document.visibilityState !== 'visible' || i >= STUFEN.length) return;

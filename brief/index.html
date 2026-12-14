@@ -60,6 +60,14 @@ footer a { color:rgba(255,255,255,0.85); }
   if (history.replaceState) history.replaceState(null, '', location.pathname);
   // Scan zaehlen: Quell-Token + c0c0c0 (16 Zeichen) = "QR gescannt"
   try { fetch(EP + '?t=' + T + 'c0c0c0&ev=open&ua=' + encodeURIComponent(navigator.userAgent.slice(0, 120)), { mode: 'no-cors', keepalive: true }); } catch (e) {}
+  // Terminklick melden (Quell-Token + b0b0b0), dann weiter zum Kalender (Tolga 14.12.2026)
+  var termin = document.getElementById('termin');
+  termin.addEventListener('click', function (e) {
+    try { fetch(EP + '?t=' + T + 'b0b0b0&ev=open&ua=' + encodeURIComponent(navigator.userAgent.slice(0, 120)), { mode: 'no-cors', keepalive: true }); } catch (x) {}
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    setTimeout(function () { location.href = termin.href; }, 250);
+  });
   // Checkliste mit demselben Quell-Token oeffnen
   document.getElementById('liste').href = '/checkliste/?t=' + T;
 })();
