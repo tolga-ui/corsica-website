@@ -17,6 +17,7 @@ h1,h2,h3 { line-height:1.15; letter-spacing:-0.01em; font-weight:700; }
 h1 { font-size:clamp(1.9rem,3.8vw,2.9rem); }
 h2 { font-size:clamp(1.6rem,3vw,2.3rem); color:var(--navy); }
 h3 { font-size:1.15rem; }
+h1,h2,h3,p,li { text-wrap:pretty; }
 p { color:var(--ink-soft); }
 a { color:inherit; text-decoration:none; }
 .wrap { max-width:var(--max); margin:0 auto; padding:0 24px; }
@@ -34,16 +35,23 @@ header { position:sticky; top:0; z-index:50; background:var(--navy); border-bott
 @media (max-width:760px){ .nav-right .mail, .nav-right .btn{ display:none; } }
 .hero { background:var(--navy); color:#fff; position:relative; overflow:hidden; }
 .hero-grid { display:grid; grid-template-columns:1.1fr 0.9fr; min-height:620px; align-items:stretch; }
-.hero-text { padding:88px 24px 80px; max-width:600px; margin-left:auto; }
-.hero-text h1 { color:#fff; }
-.hero-text p.lede { color:rgba(255,255,255,0.85); font-size:1.12rem; margin-top:24px; max-width:52ch; }
+.hero-text { padding:88px 48px 80px max(24px, calc((100vw - var(--max)) / 2 + 24px)); }
+.hero-text p.lede { color:rgba(255,255,255,0.88); font-size:1.15rem; margin-top:26px; max-width:46ch; }
+.hero-text p.lede2 { color:rgba(255,255,255,0.7); font-size:1rem; margin-top:14px; max-width:46ch; padding-left:14px; border-left:2px solid var(--accent); }
+.hero-text h1 { color:#fff; font-size:clamp(2.1rem,4.4vw,3.3rem); max-width:15ch; }
 .hero-text .cta { margin-top:34px; display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
-.hero-text .cta .tel { color:#fff; font-weight:600; font-size:1.02rem; padding:12px 6px; }
+.hero-text .cta .tel { color:#fff; font-weight:600; font-size:1.02rem; padding:12px 0; }
+.hero-ohne { grid-template-columns:1fr; min-height:0; max-width:var(--max); margin:0 auto; padding:0 24px; }
+.hero-ohne .hero-text { padding:96px 0 88px; display:grid; grid-template-columns:1fr 1fr; column-gap:64px; align-items:start; }
+.hero-ohne .hero-text h1 { grid-column:1; grid-row:1 / span 4; max-width:12ch; font-size:clamp(2.4rem,5.2vw,4rem); }
+.hero-ohne .hero-text > :not(h1) { grid-column:2; }
+.hero-ohne .hero-text p.lede { margin-top:0; max-width:52ch; }
+@media (max-width:860px){ .hero-ohne .hero-text{ display:block; padding:56px 0 48px; } .hero-ohne .hero-text h1{ max-width:15ch; } .hero-ohne .hero-text p.lede{ margin-top:26px; } }
 .hero-img { position:relative; min-height:420px; }
-.hero-img img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 18%; }
+.hero-img img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:30% center; filter:saturate(0.7) brightness(0.88); }
 .hero-img::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg, var(--navy) 0%, rgba(15,39,51,0.5) 10%, rgba(15,39,51,0) 28%); }
 .hero-img figcaption { position:absolute; right:22px; bottom:18px; font-size:0.82rem; color:rgba(255,255,255,0.75); background:rgba(15,39,51,0.55); padding:6px 10px; border-radius:4px; }
-@media (max-width:860px){ .hero-grid{ grid-template-columns:1fr; } .hero-text{ padding:56px 24px 40px; max-width:none; } .hero-img{ min-height:380px; } .hero-img::after{ background:linear-gradient(180deg, var(--navy) 0%, rgba(15,39,51,0) 12%); } .hero-img img{ object-position:center 10%; } }
+@media (max-width:860px){ .hero-grid{ grid-template-columns:1fr; } .hero-text{ padding:56px 24px 40px; max-width:none; } .hero-img{ min-height:380px; } .hero-img::after{ background:linear-gradient(180deg, var(--navy) 0%, rgba(15,39,51,0) 12%); } .hero-img img{ object-position:center center; } }
 .facts { background:var(--navy-2); color:#fff; border-top:1px solid rgba(255,255,255,0.1); }
 .facts .wrap { display:grid; grid-template-columns:repeat(3,1fr); gap:0; }
 .facts div { padding:20px 24px 20px 20px; font-size:0.95rem; border-left:1px solid rgba(255,255,255,0.12); }
@@ -82,21 +90,24 @@ section.alt { background:var(--bg-alt); }
 .step p { font-size:0.95rem; }
 .method { margin-top:40px; padding:26px 30px; background:#fff; border:1px solid var(--line); border-radius:8px; max-width:900px; }
 .method h3 { margin-bottom:8px; color:var(--navy); }
-.people { display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:24px; align-items:start; }
-.person { background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
-.person img { width:100%; height:260px; object-fit:cover; object-position:center top; display:block; }
-.person .m { padding:18px 20px 22px; }
-.person .role { font-size:0.74rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-deep); margin-bottom:5px; display:block; }
-.person b { display:block; font-size:1.05rem; color:var(--navy); }
-.person p { font-size:0.93rem; margin-top:8px; }
-.person.lead { border-color:rgba(198,161,91,0.7); box-shadow:0 18px 44px rgba(15,39,51,0.12); }
-.person.lead img { height:400px; object-position:center 18%; }
-.person.lead .role { display:inline-block; background:var(--accent); color:var(--navy); padding:4px 10px; border-radius:4px; margin-bottom:10px; }
-.person.lead b { font-size:1.4rem; }
-.person.lead .m { padding:22px 26px 26px; }
-.person.lead p { font-size:1rem; }
-@media (max-width:980px){ .people{ grid-template-columns:1fr 1fr; } .person.lead{ grid-column:1 / -1; } .person.lead img{ height:440px; object-position:center 12%; } }
-@media (max-width:600px){ .people{ grid-template-columns:1fr; } }
+.people { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:stretch; }
+.people.klein { margin-top:20px; }
+.person { background:#fff; border:1px solid var(--line); border-radius:8px; padding:28px; display:flex; gap:24px; align-items:flex-start; }
+/* Platz fuer Fotos: <span class="bild">TE</span> durch <img class="bild" src="assets/..." alt="..."> ersetzen */
+.person .bild { flex:0 0 120px; width:120px; height:150px; border-radius:6px; background:var(--bg-alt); border:1px solid var(--line); color:var(--navy); display:flex; align-items:center; justify-content:center; font-size:1.7rem; font-weight:600; letter-spacing:0.08em; object-fit:cover; }
+.person .role { font-size:0.74rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-deep); margin-bottom:6px; display:block; }
+.person b { display:block; font-size:1.35rem; color:var(--navy); white-space:nowrap; line-height:1.2; }
+.person .m { min-width:0; }
+.person p.kontakt { font-size:0.92rem; margin-top:14px; }
+.person p.kontakt a { color:var(--accent-deep); border-bottom:1px solid rgba(168,132,63,0.35); }
+.person p { font-size:0.98rem; margin-top:10px; }
+.person p a { overflow-wrap:anywhere; }
+.people.klein .person { padding:20px 24px; gap:18px; align-items:flex-start; }
+.people.klein .bild { flex-basis:64px; width:64px; height:80px; font-size:1.05rem; }
+.people.klein b { font-size:1.05rem; }
+.people.klein p { font-size:0.92rem; margin-top:6px; }
+@media (max-width:860px){ .people{ grid-template-columns:1fr; } }
+@media (max-width:600px){ .person{ gap:16px; padding:20px 18px; } .person .bild{ flex-basis:72px; width:72px; height:90px; font-size:1.1rem; } .people.klein .person{ padding:18px; gap:16px; } .people.klein .bild{ flex-basis:56px; width:56px; height:70px; font-size:0.95rem; } .people.klein{ margin-top:16px; } .person b{ font-size:1.2rem; } .person .role{ font-size:0.68rem; letter-spacing:0.07em; } .people.klein b{ font-size:1.02rem; } }
 .company { margin-top:34px; max-width:900px; color:var(--ink-soft); }
 .company p + p { margin-top:8px; }
 .qa { display:grid; grid-template-columns:1fr 1fr; gap:22px 40px; }
@@ -155,6 +166,7 @@ footer a { color:rgba(255,255,255,0.75); }
 .tw-f2 { animation-delay:.6s; } .tw-f3 { animation-delay:1.2s; }
 @keyframes tw-flacker { 0%,100% { opacity:1; } 45% { opacity:.78; } 60% { opacity:.95; } }
 @media (prefers-reduced-motion: reduce) { .tw-fire { animation:none; } .tw-spark { display:none; } }
+@media (max-width:600px){ .person .bild{flex-basis:56px !important;width:56px !important;height:70px !important;font-size:.95rem !important} .person .role{white-space:nowrap;letter-spacing:.04em} }
 </style>
 
 <!-- Open Graph -->
@@ -172,12 +184,12 @@ footer a { color:rgba(255,255,255,0.75); }
 <meta property="og:image:alt" content="Corsica Security: Wir übernehmen Errichter und Leitstellen und führen Ihr Lebenswerk fort.">
 <link rel="canonical" href="https://corsica-security.de/">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Corsica Security", "legalName": "Corsica Security GmbH", "url": "https://corsica-security.de/", "logo": "https://corsica-security.de/assets/og-image.jpg", "address": {"@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE"}, "sameAs": ["https://www.linkedin.com/company/corsica-security-gmbh"], "description": "Corsica Security übernimmt inhabergeführte Errichter und Notruf- und Serviceleitstellen in Deutschland und führt sie unter ihrem Namen weiter."}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ändert sich am Tag nach der Unterschrift?", "acceptedAnswer": {"@type": "Answer", "text": "Für Kunden und Mitarbeiter nichts. Standort, Team und Ansprechpartner bleiben, Sie führen weiter."}}, {"@type": "Question", "name": "Was passiert mit meinen Mitarbeitern?", "acceptedAnswer": {"@type": "Answer", "text": "Sie bleiben. Wir übernehmen einen Betrieb, um ihn weiterzuführen, nicht um ihn zu verkleinern."}}, {"@type": "Question", "name": "Muss ich bleiben?", "acceptedAnswer": {"@type": "Answer", "text": "In der Regel rund zwei Jahre als Geschäftsführer, zu marktüblichem Gehalt, auf Wunsch auch länger."}}, {"@type": "Question", "name": "Kaufen Sie auch Betriebe ohne eigene Leitstelle?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Errichter sind der Kern. Eine eigene Leitstelle ist ein Plus, keine Bedingung."}}, {"@type": "Question", "name": "Wie vertraulich ist das?", "acceptedAnswer": {"@type": "Answer", "text": "Vor jeder Zahl steht eine Vertraulichkeitsvereinbarung. Ohne Ihre Freigabe sprechen wir mit niemandem, auch nicht mit Mitarbeitern, Kunden oder Lieferanten."}}, {"@type": "Question", "name": "Wer finanziert das?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Gruppe deutscher Unternehmer mit Erfahrung im Buy & Build. Kein Fonds mit fester Laufzeit."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://corsica-security.de/#organization", "name": "Corsica Security GmbH", "url": "https://corsica-security.de/", "logo": "https://corsica-security.de/assets/corsica-logo.svg", "legalName": "Corsica Security GmbH", "description": "Corsica Security übernimmt inhabergeführte Errichter und Notruf- und Serviceleitstellen in Deutschland und führt sie unter ihrem Namen weiter.", "address": {"@type": "PostalAddress", "streetAddress": "Pflügerstraße 18", "postalCode": "12047", "addressLocality": "Berlin", "addressCountry": "DE"}, "identifier": {"@type": "PropertyValue", "propertyID": "HRB", "value": "Amtsgericht Charlottenburg HRB 290257 B"}, "sameAs": ["https://www.linkedin.com/company/corsica-security-gmbh"], "founder": [{"@id": "https://corsica-security.de/#tolga"}, {"@id": "https://corsica-security.de/#alain"}]}, {"@type": "Person", "@id": "https://corsica-security.de/#tolga", "name": "Tolga Ermis", "jobTitle": "Gründer und Geschäftsführer", "url": "https://corsica-security.de/#team", "image": "https://corsica-security.de/assets/team/tolga.webp", "worksFor": {"@id": "https://corsica-security.de/#organization"}, "sameAs": ["https://www.linkedin.com/in/tolgaermis/"]}, {"@type": "Person", "@id": "https://corsica-security.de/#alain", "name": "Alain Kaptan", "jobTitle": "Gründer und Geschäftsführer", "url": "https://corsica-security.de/#team", "image": "https://corsica-security.de/assets/team/alain.webp", "worksFor": {"@id": "https://corsica-security.de/#organization"}, "sameAs": ["https://www.linkedin.com/in/alainkaptan/"]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ändert sich am Tag nach der Unterschrift?", "acceptedAnswer": {"@type": "Answer", "text": "Für Kunden und Mitarbeiter nichts. Standort, Team und Ansprechpartner bleiben, Sie führen weiter."}}, {"@type": "Question", "name": "Was passiert mit meinen Mitarbeitern?", "acceptedAnswer": {"@type": "Answer", "text": "Sie bleiben. Wir übernehmen einen Betrieb, um ihn weiterzuführen, nicht um ihn zu verkleinern."}}, {"@type": "Question", "name": "Muss ich bleiben?", "acceptedAnswer": {"@type": "Answer", "text": "Sie bleiben in der Regel rund zwei Jahre Geschäftsführer, zu marktüblichem Gehalt. Die Übergabe insgesamt dauert zwei bis vier Jahre."}}, {"@type": "Question", "name": "Kaufen Sie auch Betriebe ohne eigene Leitstelle?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Errichter sind der Kern. Eine eigene Leitstelle ist ein Plus, keine Bedingung."}}, {"@type": "Question", "name": "Wie vertraulich ist das?", "acceptedAnswer": {"@type": "Answer", "text": "Vor jeder Zahl steht eine Vertraulichkeitsvereinbarung. Ohne Ihre Freigabe sprechen wir mit niemandem, auch nicht mit Mitarbeitern, Kunden oder Lieferanten."}}, {"@type": "Question", "name": "Wer finanziert das?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Gruppe deutscher Unternehmer mit Erfahrung im Buy & Build. Kein Fonds mit fester Laufzeit."}}]}</script>
 </head>
 <body>
 <div class="hinweis" id="hinweis-webinar" hidden><div class="in">
-  <b>16.02.2027:</b> VdS-Webinar zur Unternehmensnachfolge für Errichterbetriebe, mit Tolga Ermis als Referent.
+  <b>16.02.2027:</b> VdS-Webinar zur Unternehmensnachfolge für Errichterbetriebe, mit Tolga Ermis und Alain Kaptan.
   <a href="https://bildung.vds.de/de/veranstaltungen/15820" rel="noopener">Zur Anmeldung beim VdS</a>
   <button type="button" aria-label="Hinweis schließen" onclick="this.parentNode.parentNode.hidden=true;try{sessionStorage.setItem('hinweisWebinar','zu')}catch(e){}">&times;</button>
 </div></div>
@@ -192,14 +204,14 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
 </nav></header>
 <a id="top"></a>
 
-<section class="hero" style="padding:0;"><div class="hero-grid">
+<section class="hero" style="padding:0;"><div class="hero-grid hero-ohne">
   <div class="hero-text">
-    <h1>Wir übernehmen Errichter und Leitstellen und führen Ihr Lebenswerk fort. Kunden und Arbeitsplätze bleiben.</h1>
-    <p class="lede">Corsica Security ist eine Unternehmergruppe für inhabergeführte Sicherheitstechnik in Deutschland. Von Unternehmern für Unternehmer.</p>
+    <h1>Ihr Lebenswerk geht weiter.</h1>
+    <p class="lede">Wir übernehmen inhabergeführte Errichter und Leitstellen in Deutschland und führen sie unter ihrem Namen weiter. Ihre Kunden und Ihr Team bleiben.</p>
+    <p class="lede2">Sie bleiben in der Regel rund zwei Jahre Geschäftsführer, die Übergabe insgesamt dauert zwei bis vier Jahre.</p>
     <div class="cta"><a class="btn" href="#kontakt">Gespräch anfragen</a><a class="btn" href="checkliste/" style="background:transparent; border:1px solid rgba(255,255,255,0.7); color:#fff;">Nachfolge-Checkliste</a><a class="tel" href="tel:+491621898219">oder direkt: +49 162 189 8219</a></div>
     <p style="margin-top:24px; font-size:0.95rem; color:rgba(255,255,255,0.8);">Für Berater und Vermittler: <a href="fuer-vermittler/" style="color:#fff; border-bottom:1px solid rgba(255,255,255,0.4);">alles auf einer Seite</a></p>
   </div>
-  <figure class="hero-img"><img src="assets/tolga-hero.jpg" alt="Tolga Ermis"><figcaption>Tolga Ermis, Gründer und Geschäftsführer</figcaption></figure>
 </div></section>
 <div class="facts"><div class="wrap">
   <div><b>Wen wir suchen</b><span>Errichter und Leitstellen</span></div>
@@ -234,7 +246,7 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
       <li>Standort und Ihr Ruf in der Region</li>
       <li>Ihr Team und die Ansprechpartner, die Ihre Kunden kennen</li>
       <li>Ihre Kunden, Schutzobjekte und Abläufe</li>
-    </ul><p class="note">Sie führen den Betrieb in der Übergangszeit weiter, in der Regel rund zwei Jahre, auf Wunsch auch länger.</p></div>
+    </ul><p class="note">Sie führen den Betrieb in der Übergangszeit weiter: Sie bleiben in der Regel rund zwei Jahre Geschäftsführer, die Übergabe insgesamt dauert zwei bis vier Jahre.</p></div>
     <div class="box dark"><h3>Was dazukommt</h3><ul>
       <li>Kapital für Wachstum, Nachfolge und größere Aufträge</li>
       <li>Einkaufskonditionen einer Gruppe bei Herstellern, Distributoren, Software und Versicherern</li>
@@ -247,17 +259,17 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
 <section id="unterschied"><div class="wrap">
   <div class="head"><p class="label">Was uns von anderen Käufern unterscheidet</p><h2>Bei Corsica sind Sie Partner, kein Zukauf.</h2></div>
   <div class="diff">
-    <div><h3>Unternehmer, keine Konzernmanager und keine Fondsmanager.</h3><p>Unser Gründer Tolga Ermis war Ingenieur in der Automobilbranche und hat dann ein Unternehmen in der Sicherheitsbranche gegründet und geführt. Wir wissen, was es heißt, Kunden zu gewinnen, Leute zu halten und für alles geradezustehen. Und wir wissen, dass man einen Verkauf frühzeitig vorbereiten muss. Deshalb sprechen wir mit Ihnen auf Augenhöhe.</p></div>
+    <div><h3>Unternehmer, kein Konzern und kein Fonds.</h3><p>Tolga hat in der Sicherheitsbranche ein eigenes Unternehmen gegründet und geführt. Alain hat viele Jahre Firmenkäufe für Investoren begleitet. Heute kaufen wir als Unternehmer und nicht für einen Fonds. Wir wissen, was es heißt, Kunden zu gewinnen, Leute zu halten und für alles geradezustehen. Und wir wissen, dass man einen Verkauf frühzeitig vorbereiten muss. Deshalb sprechen wir mit Ihnen auf Augenhöhe.</p></div>
     <div><h3>Aus der Branche.</h3><p>Seit 2019 arbeiten wir mit Leitstellen und Errichtern. Wir kennen Ihr Geschäft und die Technik, vom Wartungsvertrag bis zur Aufschaltung.</p></div>
     <div><h3>Errichter und Leitstelle gehören zusammen.</h3><p>Andere Gruppen kommen aus der Bewachung oder kaufen nur Errichter. Wir bringen beide zusammen: Das bringt Ihrem Betrieb Aufschaltungen und wiederkehrenden Umsatz.</p></div>
-    <div><h3>Ein Ansprechpartner, kurze Wege.</h3><p>Sie verschwinden nicht in einer Konzernmaschine. Entschieden wird in Berlin, von den Menschen, mit denen Sie sprechen, ohne Investmentkomitee und ohne Beraterprozesse. Auch Betriebe ab 15 Mitarbeitern sind uns nicht zu klein.</p></div>
+    <div><h3>Feste Ansprechpartner, kurze Wege.</h3><p>Sie verschwinden nicht in einer Konzernmaschine. Sie sprechen mit Tolga und Alain, und wir verhandeln gemeinsam. Entschieden wird in Berlin, von den Menschen, mit denen Sie sprechen, ohne Investmentkomitee und ohne Beraterprozesse. Auch Betriebe ab 15 Mitarbeitern sind uns nicht zu klein.</p></div>
   </div>
 </div></section>
 
 <section class="alt" id="ablauf"><div class="wrap">
   <div class="head"><p class="label">So läuft es ab</p><h2>Sechs Schritte, schnell und klar. Nach jedem Schritt wissen Sie, woran Sie sind.</h2></div>
   <div class="steps">
-    <div class="step"><div class="t">SCHRITT 1</div><b>Erstgespräch</b><p>Per Video oder Telefon, 30 Minuten. Ohne Unterlagen, ohne Verpflichtung.</p></div>
+    <div class="step"><div class="t">SCHRITT 1</div><b>Erstgespräch</b><p>Per Video oder Telefon, 45 Minuten. Ohne Unterlagen, ohne Verpflichtung.</p></div>
     <div class="step"><div class="t">SCHRITT 2</div><b>Vertraulichkeit</b><p>Vertraulichkeitsvereinbarung, beidseitig. Ohne Ihre Freigabe sprechen wir mit niemandem.</p></div>
     <div class="step"><div class="t">SCHRITT 3</div><b>Unterlagen</b><p>Drei Jahresabschlüsse und eine Beschreibung des Betriebs. Mehr brauchen wir fürs Erste nicht.</p></div>
     <div class="step"><div class="t">SCHRITT 4</div><b>Persönliches Treffen</b><p>Bei Ihnen im Betrieb. Wir lernen uns kennen und sprechen über Ihre Zahlen und Ihre Vorstellungen.</p></div>
@@ -268,11 +280,14 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
 </div></section>
 
 <section id="team"><div class="wrap">
-  <div class="head"><p class="label">Wer dahintersteht</p><h2>Ein Gründer aus der Branche. Zwei Gesellschafter, die selbst Gruppen aufgebaut haben.</h2></div>
+  <div class="head"><h2>Wer wir sind</h2><p class="intro">Wir sind zwei Geschäftsführer und führen die Gespräche mit Ihnen gemeinsam. Hinter uns stehen zwei Gesellschafter, die selbst Unternehmen aufgebaut haben.</p></div>
   <div class="people">
-    <div class="person lead"><img src="assets/portrait.jpg" alt="Tolga Ermis" style="object-position:center 40%;"><div class="m"><span class="role">Gründer &amp; Geschäftsführer</span><b>Tolga Ermis</b><p>Wirtschaftsingenieur und Unternehmer, Gründer von promiseQ, danach Vertriebsleiter Europa bei einem US-Anbieter für Video-KI. Seit 2019 in der Sicherheitsbranche. Ihr Ansprechpartner vom ersten Gespräch bis zur Übergabe.</p></div></div>
-    <div class="person"><img src="assets/abbas.jpg" alt="Abbas Hajizadeh"><div class="m"><span class="role">Gründungsgesellschafter</span><b>Abbas Hajizadeh</b><p>15 Jahre Private Equity, rund 750 Mio. Euro in deutsche Unternehmen investiert. Gründer von Latentine (Künstliche Intelligenz).</p></div></div>
-    <div class="person"><img src="assets/philip.jpg" alt="Philip Trockels"><div class="m"><span class="role">Gründungsgesellschafter</span><b>Philip Trockels</b><p>Gründer und Geschäftsführer von felmo, über 200 Mitarbeiter an 25 Standorten. Unternehmer in regulierten Dienstleistungen.</p></div></div>
+    <div class="person"><img class="bild" src="assets/team/tolga.webp" alt="Tolga Ermis" width="320" height="400" loading="lazy" decoding="async"><div class="m"><span class="role">Gründer und Geschäftsführer</span><b>Tolga Ermis</b><p>Tolga ist Wirtschaftsingenieur. Als Ingenieur in der Automobilindustrie hat er Kamerasoftware für Fahrerassistenzsysteme entwickelt. 2019 gründete er promiseQ, ein Unternehmen für KI-Videoanalyse, das Leitstellen bei der Prüfung von Alarmen unterstützt hat, und führte es als Geschäftsführer. Danach war er Vertriebsleiter Europa bei Actuate, einem US-Anbieter von KI-Videoanalyse für Leitstellen. Seit 2019 arbeitet er mit Errichtern und Leitstellen.</p><p class="kontakt"><a href="mailto:tolga.ermis@corsica-security.de">tolga.ermis@corsica-security.de</a></p></div></div>
+    <div class="person"><img class="bild" src="assets/team/alain.webp" alt="Alain Kaptan" width="320" height="400" loading="lazy" decoding="async"><div class="m"><span class="role">Gründer und Geschäftsführer</span><b>Alain Kaptan</b><p>Alain war rund zehn Jahre in Private Equity (All Seas Capital) und M&amp;A (Rothschild, Credit Suisse) tätig. Zuletzt hat er für einen Buy-and-Build-Investor das Deutschlandgeschäft aufgebaut.</p><p class="kontakt"><a href="mailto:alain.kaptan@corsica-security.de">alain.kaptan@corsica-security.de</a></p></div></div>
+  </div>
+  <div class="people klein">
+    <div class="person"><img class="bild" src="assets/team/abbas.webp" alt="Abbas Hajizadeh" width="320" height="400" loading="lazy" decoding="async"><div class="m"><span class="role">Gesellschafter</span><b>Abbas Hajizadeh</b><p>Abbas hat in 15 Jahren Private Equity rund 750&nbsp;Mio.&nbsp;Euro in deutsche Unternehmen investiert und das KI-Unternehmen Latentine gegründet.</p></div></div>
+    <div class="person"><img class="bild" src="assets/team/philip.webp" alt="Philip Trockels" width="320" height="400" loading="lazy" decoding="async"><div class="m"><span class="role">Gesellschafter</span><b>Philip Trockels</b><p>Philip hat felmo gegründet und führt das Unternehmen mit über 200 Mitarbeitern an 25 Standorten.</p></div></div>
   </div>
   <div class="company"><p>Corsica Security ist finanziert durch eine Gruppe deutscher Unternehmer mit Erfahrung im Buy &amp; Build. Kein Fonds mit fester Laufzeit.</p></div>
 </div></section>
@@ -360,7 +375,7 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
   <div class="qa">
     <div><b>Was ändert sich am Tag nach der Unterschrift?</b><p>Für Kunden und Mitarbeiter nichts. Standort, Team und Ansprechpartner bleiben, Sie führen weiter.</p></div>
     <div><b>Was passiert mit meinen Mitarbeitern?</b><p>Sie bleiben. Wir übernehmen einen Betrieb, um ihn weiterzuführen, nicht um ihn zu verkleinern.</p></div>
-    <div><b>Muss ich bleiben?</b><p>In der Regel rund zwei Jahre als Geschäftsführer, zu marktüblichem Gehalt, auf Wunsch auch länger.</p></div>
+    <div><b>Muss ich bleiben?</b><p>Sie bleiben in der Regel rund zwei Jahre Geschäftsführer, zu marktüblichem Gehalt. Die Übergabe insgesamt dauert zwei bis vier Jahre.</p></div>
     <div><b>Kaufen Sie auch Betriebe ohne eigene Leitstelle?</b><p>Ja. Errichter sind der Kern. Eine eigene Leitstelle ist ein Plus, keine Bedingung.</p></div>
     <div><b>Wie vertraulich ist das?</b><p>Vor jeder Zahl steht eine Vertraulichkeitsvereinbarung. Ohne Ihre Freigabe sprechen wir mit niemandem, auch nicht mit Mitarbeitern, Kunden oder Lieferanten.</p></div>
     <div><b>Wer finanziert das?</b><p>Eine Gruppe deutscher Unternehmer mit Erfahrung im Buy &amp; Build. Kein Fonds mit fester Laufzeit.</p></div>
@@ -431,7 +446,7 @@ if(!zu&&new Date()<new Date(2027,1,17))el.hidden=false;})();
 </div></section>
 
 <footer><div class="wrap foot">
-  <span>© 2026 Corsica Security GmbH · Amtsgericht Charlottenburg, HRB 290257 B · Stand November 2026</span>
+  <span>© 2026 Corsica Security GmbH · Amtsgericht Charlottenburg, HRB 290257 B · Stand Dezember 2026</span>
   <span><a href="presse/">Presse</a> · <a href="fuer-vermittler/">Für Vermittler</a> · <a href="sicherheitsfirma-verkaufen/">Sicherheitsfirma verkaufen</a> · <a href="errichter-nachfolge/">Nachfolge im Errichterbetrieb</a> · <a href="leitstelle-verkaufen/">Leitstelle verkaufen</a> · <a href="/blog/">Blog</a> &middot; <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
 </div></footer>
 <script>
